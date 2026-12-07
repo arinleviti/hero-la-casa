@@ -46,7 +46,7 @@ export const heroImage = {
 }
 
 export const videoData = {
-	src: "https://res.cloudinary.com/dvr9t29vj/video/upload/v1793784019/kanta-game-small_eq7hlo.mp4",
+	src: "https://res.cloudinary.com/dvr9t29vj/video/upload/v1796648206/6585A01F-C53D-43A1-8408-A6F3575F0C08-1mb_qoyurc.mp4",
 	title: "Video Artisti"
 }
 export const textVideoData = {
