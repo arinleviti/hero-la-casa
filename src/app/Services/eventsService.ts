@@ -9,6 +9,8 @@ export interface RestaurantEvent {
   to: string; // ISO date string, e.g. '2026-09-12'
   link?: string;
   videoLink?: string; // optional hosted video URL (e.g. Cloudinary), played directly in an in-page modal instead of opening `link` in a new tab
+  imageLink?: string; // optional image (e.g. a poster) shown in an in-page modal; takes the place of `link` on the row, which becomes the modal's booking button
+  description?: string; // optional text shown under the image in the image modal; line breaks are kept
 }
 
 // The "burger of the month" entry. It doesn't come from a single date but
@@ -120,17 +122,33 @@ export const restaurantEvents: RestaurantEvent[] = [
   },
   {
     id: 10,
-    icon: '/events-icons/krampus-icon.svg',
+    icon: '/events-icons/krampus-icon.webp',
     title: '👹Arrivano i Krampus!⛓️',
     from: '2026-12-06',
     to: '2026-12-06'
   },
    {
     id: 11,
-    icon: '/events-icons/santa-grump-icon.svg',
+    icon: '/events-icons/santa-grinch-icon.webp',
     title: '🎅Babbo Natale e il Grinch!🤢',
     from: '2026-12-23',
     to: '2026-12-23'
+  },
+  {
+    id: 12,
+    icon: '/events-icons/calendario-avvento-icon.webp',
+    title: "🎄Il Calendario dell'Avvento di Hero🎁",
+    from: '2026-12-01',
+    to: '2026-12-23',
+    link: 'https://heroburger.plateform.app/frontpage/esperienze',
+    imageLink: '/events/calendario-avvento.webp',
+    description: `Ogni giorno, dal 1° al 23 dicembre, ti aspetta una sorpresa diversa!
+
+🍔 Prenota il tuo tavolo
+🎁 Vieni a mangiare da Hero
+✨ Ritira il premio del giorno
+
+23 giorni, 23 sorprese e un solo posto dove trovarle: HERO! ❤️`,
   },
 ];
 

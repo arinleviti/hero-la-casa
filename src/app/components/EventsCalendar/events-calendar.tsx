@@ -173,9 +173,57 @@ function EventVideoModal({ event, onClose }: EventVideoModalProps) {
   );
 }
 
+interface EventImageModalProps {
+  event: RestaurantEvent | null;
+  onClose: () => void;
+}
+
+// Shows an event's poster (imageLink) with its description underneath and,
+// when the event has a link, a booking button. Shares the video modal's
+// frame styles so the two modals look alike.
+function EventImageModal({ event, onClose }: EventImageModalProps) {
+  if (!event || !event.imageLink) return null;
+
+  return (
+    <Modal
+      show={true}
+      onHide={onClose}
+      centered
+      fullscreen="sm-down"
+      dialogClassName={styles.videoModalDialog}
+      contentClassName={styles.videoModalContent}
+    >
+      <Modal.Header closeButton className={styles.videoModalHeader}>
+        <Modal.Title className={styles.videoModalTitle}>{event.title}</Modal.Title>
+      </Modal.Header>
+      <Modal.Body className={styles.videoModalBody}>
+        <div className={styles.imageWrapper}>
+          <Image
+            src={event.imageLink}
+            alt={event.title}
+            width={962}
+            height={1280}
+            sizes="(max-width: 576px) 100vw, 380px"
+            className={styles.imageElement}
+          />
+        </div>
+        {event.description && (
+          <p className={styles.imageDescription}>{event.description}</p>
+        )}
+        {event.link && (
+          <SmartLink href={event.link} className={styles.videoInfoLink}>
+            Prenota il tuo tavolo
+          </SmartLink>
+        )}
+      </Modal.Body>
+    </Modal>
+  );
+}
+
 export default function EventsCalendar() {
   const [selectedBurger, setSelectedBurger] = useState<Burger | null>(null);
   const [selectedVideoEvent, setSelectedVideoEvent] = useState<RestaurantEvent | null>(null);
+  const [selectedImageEvent, setSelectedImageEvent] = useState<RestaurantEvent | null>(null);
 
   const monthColumns = useMemo(() => {
     const columns = buildEmptyMonthColumns();
@@ -218,7 +266,32 @@ export default function EventsCalendar() {
 
   const renderEntry = (entry: CalendarEntry) => {
     if (entry.kind === 'event') {
-      const { id, icon, title, link, videoLink } = entry.data;
+      const { id, icon, title, link, videoLink, imageLink } = entry.data;
+
+      // Events with an imageLink open an in-page poster modal (the event's
+      // link, if any, becomes the booking button inside it).
+      if (imageLink) {
+        return (
+          <button
+            key={`event-${id}`}
+            type="button"
+            onClick={() => setSelectedImageEvent(entry.data)}
+            className={styles.entryRow}
+          >
+            <Image
+              src={icon}
+              alt=""
+              width={56}
+              height={56}
+              className={styles.entryIcon}
+            />
+            <div className={styles.entryText}>
+              <span className={styles.entryTitle}>{title}</span>
+              <span className={styles.entryDate}>{formatEventDate(entry.data)}</span>
+            </div>
+          </button>
+        );
+      }
 
       if (!link) {
         return (
@@ -343,6 +416,11 @@ export default function EventsCalendar() {
       <EventVideoModal
         event={selectedVideoEvent}
         onClose={() => setSelectedVideoEvent(null)}
+      />
+
+      <EventImageModal
+        event={selectedImageEvent}
+        onClose={() => setSelectedImageEvent(null)}
       />
     </Container>
   );
