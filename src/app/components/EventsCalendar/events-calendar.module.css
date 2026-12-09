@@ -207,6 +207,12 @@
   object-fit: contain;
 }
 
+.comingSoonLogo {
+  width: 140px;
+  height: auto;
+  margin: 0.5rem 0;
+}
+
 .imageDescription {
   white-space: pre-line;
   text-align: center;

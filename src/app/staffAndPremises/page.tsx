@@ -1,10 +1,11 @@
 
 import styles from './page.module.css';
 import { staffCards } from '../Services/staffPremises';
-import { Container, Row, Col, Button } from 'react-bootstrap';
+import { Container, Row, Col } from 'react-bootstrap';
 import StaffCard from './Components/StaffCard/staff-card'
 import Image from 'next/image';
 import PageClient from './page-client'; // Client-side Swiper component
+import ReserveButton from './reserve-button-client'; // Client-side button with GA tracking
 
 export default function StaffPremises() {
   return (
@@ -51,13 +52,7 @@ export default function StaffPremises() {
                 Hero – La casa del burger si trova ora in una <strong>nuova sede</strong> nel centro di Predazzo. Il ristorante, grazie al grande successo ottenuto, si è trasferito in uno <strong>spazio più ampio</strong>, mantenendo però intatti l’arredamento in legno tipico e l’atmosfera calda e familiare che lo hanno reso celebre.
                 Che aspetti? <strong>Prenota un tavolo e assapora tutte le specialità!</strong>
               </p>
-              <Button as="a"
-                href="https://heroburger.plateform.app/"
-                target="_blank"  // optional: opens in new tab
-                rel="noopener noreferrer"
-                className={styles.reserveButton}>
-                RISERVA UN TAVOLO
-              </Button>
+              <ReserveButton className={styles.reserveButton} />
             </Col>
 
           </Row>

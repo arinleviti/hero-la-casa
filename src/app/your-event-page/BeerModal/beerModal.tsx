@@ -4,6 +4,7 @@ import { Modal, Button } from 'react-bootstrap';
 import { Beer } from '../../Services/menuItems';
 import Image from 'next/image';
 import styles from './beerModal.module.css';
+import { sendGAEvent } from '@next/third-parties/google';
 
 interface Props {
   beer: Beer | null;
@@ -77,6 +78,11 @@ const BootstrapBeerModal: React.FC<Props> = ({ beer, onClose }: Props) => {
           <Button
             className={styles.reserveButton}
             onClick={() => {
+              sendGAEvent('event', 'prenota_click', {
+                button_location: 'beer_modal',
+                beer_name: beer.name,
+                restaurant: 'Hero Burger Predazzo',
+              });
               onClose();
               window.open('https://heroburger.plateform.app/', '_blank');
             }}

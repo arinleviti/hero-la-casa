@@ -32,6 +32,11 @@ export type CalendarEntry =
 // --- DATA -------------------------------------------------------------
 // Edit these arrays to add/remove events. Dates use ISO format
 // (YYYY-MM-DD) so they sort and parse predictably.
+//
+// Google Analytics: any `link` to heroburger.plateform.app is tracked
+// automatically by events-calendar.tsx (esperienze_click for
+// /frontpage/esperienze..., prenota_click for the booking page). If you add
+// a Plateform link anywhere else on the site, track it too — see CLAUDE.md.
 
 export const restaurantEvents: RestaurantEvent[] = [
   {
@@ -149,6 +154,101 @@ export const restaurantEvents: RestaurantEvent[] = [
 ✨ Ritira il premio del giorno
 
 23 giorni, 23 sorprese e un solo posto dove trovarle: HERO! ❤️`,
+  },
+
+  // --- GENNAIO 2027 ---
+  {
+    id: 13,
+    icon: '/logos/kanta-game-logo.webp',
+    title: '🧑‍🎤Serata Kanta Game🎤',
+    from: '2027-01-14',
+    to: '2027-01-14',
+    link: 'https://heroburger.plateform.app/frontpage/esperienze/377bca57f7e0ac982c0f737c0169f9cf',
+    videoLink: 'https://res.cloudinary.com/dvr9t29vj/video/upload/v1788526568/kanta-game_yzhbgw.mp4'
+  },
+  {
+    id: 14,
+    icon: '/burger-jukebox-tiny.webp',
+    title: '🍔Burger & Jukebox🎶',
+    from: '2027-01-21',
+    to: '2027-01-21',
+    link: 'https://heroburger.plateform.app/frontpage/esperienze/e9528526631b43d3c5b394694c32f6a0',
+    videoLink: 'https://res.cloudinary.com/dvr9t29vj/video/upload/v1777392357/Video-2026-04-10-13-37-10_kjtxcr.mp4',
+  },
+
+  // --- FEBBRAIO 2027 ---
+  {
+    id: 16,
+    icon: '/logos/kanta-game-logo.webp',
+    title: '🧑‍🎤Serata Kanta Game🎤',
+    from: '2027-02-04',
+    to: '2027-02-04',
+    link: 'https://heroburger.plateform.app/frontpage/esperienze/377bca57f7e0ac982c0f737c0169f9cf',
+    videoLink: 'https://res.cloudinary.com/dvr9t29vj/video/upload/v1788526568/kanta-game_yzhbgw.mp4'
+  },
+  {
+    id: 17,
+    icon: '/burger-jukebox-tiny.webp',
+    title: '🍔Burger & Jukebox🎶',
+    from: '2027-02-18',
+    to: '2027-02-18',
+    link: 'https://heroburger.plateform.app/frontpage/esperienze/e9528526631b43d3c5b394694c32f6a0',
+    videoLink: 'https://res.cloudinary.com/dvr9t29vj/video/upload/v1777392357/Video-2026-04-10-13-37-10_kjtxcr.mp4',
+  },
+  {
+    id: 18,
+    icon: '/Experiences/hearts.png',
+    title: '💘San Valentino💘',
+    from: '2027-02-14',
+    to: '2027-02-14',
+  },
+  {
+    id: 19,
+    icon: '/events-icons/martedi-grasso-icon.webp',
+    title: '🎭Martedì Grasso🎉',
+    from: '2027-02-09',
+    to: '2027-02-09',
+  },
+  {
+    id: 20,
+    icon: '/events-icons/burger-maschera-icon.webp',
+    title: '🍔I Burger in maschera🎭',
+    from: '2027-02-04',
+    to: '2027-02-09',
+  },
+  {
+    id: 21,
+    icon: '/events-icons/beer-to-ride-icon.webp',
+    title: '🚲Beer to Ride🍺',
+    from: '2027-02-11',
+    to: '2027-02-11',
+  },
+
+  // --- MARZO 2027 ---
+  {
+    id: 22,
+    icon: '/logos/kanta-game-logo.webp',
+    title: '🧑‍🎤Serata Kanta Game🎤',
+    from: '2027-03-04',
+    to: '2027-03-04',
+    link: 'https://heroburger.plateform.app/frontpage/esperienze/377bca57f7e0ac982c0f737c0169f9cf',
+    videoLink: 'https://res.cloudinary.com/dvr9t29vj/video/upload/v1788526568/kanta-game_yzhbgw.mp4'
+  },
+  {
+    id: 23,
+    icon: '/burger-jukebox-tiny.webp',
+    title: '🍔Burger & Jukebox🎶',
+    from: '2027-03-18',
+    to: '2027-03-18',
+    link: 'https://heroburger.plateform.app/frontpage/esperienze/e9528526631b43d3c5b394694c32f6a0',
+    videoLink: 'https://res.cloudinary.com/dvr9t29vj/video/upload/v1777392357/Video-2026-04-10-13-37-10_kjtxcr.mp4',
+  },
+  {
+    id: 24,
+    icon: '/events-icons/beer-to-ride-icon.webp',
+    title: '🚲Beer to Ride🍺',
+    from: '2027-03-11',
+    to: '2027-03-11',
   },
 ];
 

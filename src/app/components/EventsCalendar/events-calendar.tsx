@@ -13,6 +13,7 @@ import {
 } from '../../Services/eventsService';
 import { burgers, Burger } from '../../Services/menuItems';
 import BootstrapBurgerModal from '../SwiperObject/SwiperModal/swiper-modal';
+import { sendGAEvent } from '@next/third-parties/google';
 
 interface MonthColumn {
   year: number;
@@ -68,23 +69,43 @@ function isInternalLink(href: string): boolean {
   return href.startsWith('/');
 }
 
+// True for links that lead to the Plateform site (booking or experiences).
+function isPlateformLink(href: string): boolean {
+  return href.includes('plateform.app');
+}
+
+// Sends a GA event for a click that leads to Plateform: 'esperienze_click'
+// for the experiences pages (/frontpage/esperienze and its single
+// experiences), otherwise 'prenota_click' — the same event as the navbar's
+// PRENOTA button. Tagged with where the click happened and which event it
+// was for.
+function trackPlateformClick(href: string, location: string, eventTitle: string) {
+  const gaEvent = href.includes('/esperienze') ? 'esperienze_click' : 'prenota_click';
+  sendGAEvent('event', gaEvent, {
+    button_location: location,
+    event_name: eventTitle,
+    restaurant: 'Hero Burger Predazzo',
+  });
+}
+
 interface SmartLinkProps {
   href: string;
   className?: string;
   children: ReactNode;
+  onClick?: () => void;
 }
 
-function SmartLink({ href, className, children }: SmartLinkProps) {
+function SmartLink({ href, className, children, onClick }: SmartLinkProps) {
   if (isInternalLink(href)) {
     return (
-      <Link href={href} className={className}>
+      <Link href={href} className={className} onClick={onClick}>
         {children}
       </Link>
     );
   }
 
   return (
-    <a href={href} target="_blank" rel="noopener noreferrer" className={className}>
+    <a href={href} target="_blank" rel="noopener noreferrer" className={className} onClick={onClick}>
       {children}
     </a>
   );
@@ -164,7 +185,15 @@ function EventVideoModal({ event, onClose }: EventVideoModalProps) {
           </button>
         </div>
         {event.link && (
-          <SmartLink href={event.link} className={styles.videoInfoLink}>
+          <SmartLink
+            href={event.link}
+            className={styles.videoInfoLink}
+            onClick={
+              isPlateformLink(event.link)
+                ? () => trackPlateformClick(event.link!, 'event_video_modal', event.title)
+                : undefined
+            }
+          >
             Clicca qui per info
           </SmartLink>
         )}
@@ -211,10 +240,58 @@ function EventImageModal({ event, onClose }: EventImageModalProps) {
           <p className={styles.imageDescription}>{event.description}</p>
         )}
         {event.link && (
-          <SmartLink href={event.link} className={styles.videoInfoLink}>
+          <SmartLink
+            href={event.link}
+            className={styles.videoInfoLink}
+            onClick={
+              isPlateformLink(event.link)
+                ? () => trackPlateformClick(event.link!, 'event_image_modal', event.title)
+                : undefined
+            }
+          >
             Prenota il tuo tavolo
           </SmartLink>
         )}
+      </Modal.Body>
+    </Modal>
+  );
+}
+
+interface EventComingSoonModalProps {
+  event: RestaurantEvent | null;
+  onClose: () => void;
+}
+
+// For events that have no details yet (no link, video or image): shows the
+// Hero logo and a "details coming soon" note, in the same frame as the other
+// event modals.
+function EventComingSoonModal({ event, onClose }: EventComingSoonModalProps) {
+  if (!event) return null;
+
+  return (
+    <Modal
+      show={true}
+      onHide={onClose}
+      centered
+      fullscreen="sm-down"
+      dialogClassName={styles.videoModalDialog}
+      contentClassName={styles.videoModalContent}
+    >
+      <Modal.Header closeButton className={styles.videoModalHeader}>
+        <Modal.Title className={styles.videoModalTitle}>{event.title}</Modal.Title>
+      </Modal.Header>
+      <Modal.Body className={styles.videoModalBody}>
+        <Image
+          src="/logo-nero.png"
+          alt="Logo Hero Burger"
+          width={361}
+          height={413}
+          className={styles.comingSoonLogo}
+        />
+        <p className={styles.imageDescription}>
+          I dettagli di questo evento verranno pubblicati a breve.{'\n'}
+          <strong>Stay tuned!</strong>
+        </p>
       </Modal.Body>
     </Modal>
   );
@@ -224,6 +301,7 @@ export default function EventsCalendar() {
   const [selectedBurger, setSelectedBurger] = useState<Burger | null>(null);
   const [selectedVideoEvent, setSelectedVideoEvent] = useState<RestaurantEvent | null>(null);
   const [selectedImageEvent, setSelectedImageEvent] = useState<RestaurantEvent | null>(null);
+  const [selectedComingSoonEvent, setSelectedComingSoonEvent] = useState<RestaurantEvent | null>(null);
 
   const monthColumns = useMemo(() => {
     const columns = buildEmptyMonthColumns();
@@ -293,9 +371,15 @@ export default function EventsCalendar() {
         );
       }
 
+      // Events with no details yet open a "coming soon" modal.
       if (!link) {
         return (
-          <div key={`event-${id}`} className={styles.entryRow}>
+          <button
+            key={`event-${id}`}
+            type="button"
+            onClick={() => setSelectedComingSoonEvent(entry.data)}
+            className={styles.entryRow}
+          >
             <Image
               src={icon}
               alt=""
@@ -307,7 +391,7 @@ export default function EventsCalendar() {
               <span className={styles.entryTitle}>{title}</span>
               <span className={styles.entryDate}>{formatEventDate(entry.data)}</span>
             </div>
-          </div>
+          </button>
         );
       }
       // Events with a videoLink open an in-page video modal instead of
@@ -336,7 +420,16 @@ export default function EventsCalendar() {
       }
 
       return (
-        <SmartLink key={`event-${id}`} href={link} className={styles.entryRow}>
+        <SmartLink
+          key={`event-${id}`}
+          href={link}
+          className={styles.entryRow}
+          onClick={
+            isPlateformLink(link)
+              ? () => trackPlateformClick(link, 'events_calendar', title)
+              : undefined
+          }
+        >
           <Image
             src={icon}
             alt=""
@@ -421,6 +514,11 @@ export default function EventsCalendar() {
       <EventImageModal
         event={selectedImageEvent}
         onClose={() => setSelectedImageEvent(null)}
+      />
+
+      <EventComingSoonModal
+        event={selectedComingSoonEvent}
+        onClose={() => setSelectedComingSoonEvent(null)}
       />
     </Container>
   );
