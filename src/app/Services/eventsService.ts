@@ -1,6 +1,6 @@
 // A regular restaurant event (karaoke night, tasting, party, etc.). Can span
 // a single day (from === to) or a longer period, just like the
-// burger-of-the-month entries below.
+// limited-edition entries below.
 export interface RestaurantEvent {
   id: number;
   icon: string; // root-relative path into /public, e.g. '/events-icons/karaoke.svg' or '/burger-jukebox-tiny.webp'
@@ -13,12 +13,16 @@ export interface RestaurantEvent {
   description?: string; // optional text shown under the image in the image modal; line breaks are kept
 }
 
-// The "burger of the month" entry. It doesn't come from a single date but
-// from a date range, and it references a Burger from menuItems.tsx by id
-// instead of carrying its own icon/title/link.
-export interface BurgerOfTheMonthEvent {
+// A "limited edition" burger entry: a special burger available for a short
+// time (usually less than a month), shown in the calendar as
+// "Limited Edition: <name>". It references a Burger from menuItems.tsx by id
+// instead of carrying its own icon/title/link. The burger itself usually has
+// onMenu: false so it stays out of the menu page.
+// Not to be confused with the Season Burger (Burger.seasonBurger), which
+// changes every season and is shown in the homepage marquee.
+export interface LimitedEditionEvent {
   id: number;
-  burgerId: number; // set this to the Burger.id you want featured that month
+  burgerId: number; // set this to the Burger.id of the limited edition
   from: string; // ISO date string, e.g. '2026-09-01'
   to: string; // ISO date string, e.g. '2026-09-30'
 }
@@ -27,7 +31,7 @@ export interface BurgerOfTheMonthEvent {
 // without guessing at shape.
 export type CalendarEntry =
   | { kind: 'event'; data: RestaurantEvent }
-  | { kind: 'burgerOfTheMonth'; data: BurgerOfTheMonthEvent };
+  | { kind: 'limitedEdition'; data: LimitedEditionEvent };
 
 // --- DATA -------------------------------------------------------------
 // Edit these arrays to add/remove events. Dates use ISO format
@@ -260,25 +264,24 @@ MA ATTENZIONE... con lui arriverà anche il GRINCH 💚 che, con il suo caratter
   },
 ];
 
-// Set the burgerId by hand for each month you want to feature. This is
-// intentionally manual rather than auto-detected from Burger.burgerOfTheMonth,
-// so you decide which burger appears in which of the three columns.
-export const burgerOfTheMonthEvents: BurgerOfTheMonthEvent[] = [
+// Limited editions shown in the calendar. Set the burgerId and the dates by
+// hand for each one; the entry appears in the month of its `from` date.
+export const limitedEditionEvents: LimitedEditionEvent[] = [
   {
     id: 1,
-    burgerId: 45, // burger featured this month
+    burgerId: 45, // HALLOWEEN
     from: '2026-10-12',
     to: '2026-11-01',
   },
   {
     id: 2,
-    burgerId: 46, // burger featured next month
+    burgerId: 46, // KRAMPUS
     from: '2026-11-16',
     to: '2026-12-06',
   },
   {
     id: 3,
-    burgerId: 48, // NONNA CLAUS (limited edition)
+    burgerId: 48, // NONNA CLAUS
     from: '2026-12-23',
     to: '2027-01-10',
   },

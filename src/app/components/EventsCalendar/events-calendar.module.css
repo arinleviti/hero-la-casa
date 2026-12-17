@@ -62,12 +62,12 @@
   background-color: rgba(123, 166, 222, 0.28);
 }
 
-.burgerOfTheMonthRow {
+.limitedEditionRow {
   background-color: #fbf3e7;
 }
 
-.burgerOfTheMonthRow:hover,
-.burgerOfTheMonthRow:focus {
+.limitedEditionRow:hover,
+.limitedEditionRow:focus {
   background-color: #f5e6cd;
 }
 

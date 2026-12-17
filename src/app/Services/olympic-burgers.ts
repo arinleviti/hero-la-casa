@@ -18,7 +18,7 @@ export const olympicBurgers: Burger[] = [
     allergens: ["glutine"], // list allergens for allergy info
     categories: ["manzo"], // e.g., vegan, vegetarian, fish, beef, spicy...
     priceOptions: [{ weight: 160, price: 16.90 }],
-    burgerOfTheMonth: false,
+    seasonBurger: false,
     olympian: true,
     extras: [
       { name: "Bacon nelle patate", price: 1.50 },
@@ -48,7 +48,7 @@ export const olympicBurgers: Burger[] = [
     allergens: ["glutine", "latticini"], // list allergens for allergy info
     categories: ["manzo"], // e.g., vegan, vegetarian, fish, beef, spicy...
     priceOptions: [{ weight: 200, price: 16.90 }],
-    burgerOfTheMonth: false,
+    seasonBurger: false,
     olympian: true,
     extras: [
       { name: "Bacon nelle patate", price: 1.50 },
@@ -78,7 +78,7 @@ export const olympicBurgers: Burger[] = [
     allergens: ["glutine"], // list allergens for allergy info
     categories: ["pollo"], // e.g., vegan, vegetarian, fish, beef, spicy...
     priceOptions: [{ weight: 140, price: 16.90 }],
-    burgerOfTheMonth: false,
+    seasonBurger: false,
     olympian: true,
     extras: [
       { name: "Bacon nelle patate", price: 1.50 },
@@ -108,7 +108,7 @@ export const olympicBurgers: Burger[] = [
     allergens: ["glutine", "latticini"], // list allergens for allergy info
     categories: ["maiale"], // e.g., vegan, vegetarian, fish, beef, spicy...
     priceOptions: [{ weight: 180, price: 16.90 }],
-    burgerOfTheMonth: false,
+    seasonBurger: false,
     olympian: true,
     extras: [
       { name: "Bacon nelle patate", price: 1.50 },
@@ -135,7 +135,7 @@ export const olympicBurgers: Burger[] = [
     allergens: ["glutine", "pesce"], // list allergens for allergy info
     categories: ["pesce"], // e.g., vegan, vegetarian, fish, beef, spicy...
     priceOptions: [{ weight: 120, price: 16.90 }],
-    burgerOfTheMonth: false,
+    seasonBurger: false,
     olympian: true,
     extras: [
       { name: "Bacon nelle patate", price: 1.50 },

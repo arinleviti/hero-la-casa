@@ -2,6 +2,13 @@
 
 Sito Next.js (App Router) del ristorante Hero Burger di Predazzo. I contenuti (menu, eventi, recensioni…) stanno nei file in `src/app/Services/`.
 
+## Season Burger e Limited Edition: sono due cose diverse
+
+- **Season Burger**: cambia ogni stagione. È il burger con `seasonBurger: true` in `menuItems.tsx` (uno solo alla volta) e compare nel **marquee** della home con la scritta "BURGER DI STAGIONE!". Di solito è anche nel menu.
+- **Limited Edition**: dura poco, di solito meno di un mese. Si aggiunge il burger in `menuItems.tsx` (di solito con `onMenu: false`, così non compare nel menu) e una voce in `limitedEditionEvents` in `eventsService.ts` con le date: compare nel **calendario** come "Limited Edition: <nome>".
+- `onMenu: false` vuol dire solo "nascondi dal menu e dal carosello della home", non "è una limited edition".
+- Non usare più "burger del mese / burger of the month" nel codice.
+
 ## Google Analytics: ogni link a Plateform deve inviare un evento
 
 Ogni pulsante o link che porta a `heroburger.plateform.app` deve inviare un evento a Google Analytics con `sendGAEvent` (da `@next/third-parties/google`). Quando aggiungi un nuovo pulsante, modal o evento con un link a Plateform, aggiungi anche il tracciamento.

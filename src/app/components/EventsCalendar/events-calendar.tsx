@@ -7,7 +7,7 @@ import Link from 'next/link';
 import styles from './events-calendar.module.css';
 import {
   restaurantEvents,
-  burgerOfTheMonthEvents,
+  limitedEditionEvents,
   CalendarEntry,
   RestaurantEvent,
 } from '../../Services/eventsService';
@@ -320,8 +320,8 @@ export default function EventsCalendar() {
       placeInColumn({ kind: 'event', data: event }, event.from);
     });
 
-    burgerOfTheMonthEvents.forEach((bom) => {
-      placeInColumn({ kind: 'burgerOfTheMonth', data: bom }, bom.from);
+    limitedEditionEvents.forEach((limitedEdition) => {
+      placeInColumn({ kind: 'limitedEdition', data: limitedEdition }, limitedEdition.from);
     });
 
     columns.forEach((c) =>
@@ -451,10 +451,10 @@ export default function EventsCalendar() {
 
     return (
       <button
-        key={`bom-${id}`}
+        key={`limited-${id}`}
         type="button"
         onClick={() => setSelectedBurger(burger)}
-        className={`${styles.entryRow} ${styles.burgerOfTheMonthRow}`}
+        className={`${styles.entryRow} ${styles.limitedEditionRow}`}
       >
         <Image
           src={burger.imageSmallUrl || '/images/placeholder.png'}
@@ -464,7 +464,7 @@ export default function EventsCalendar() {
           className={styles.entryIcon}
         />
         <div className={styles.entryText}>
-          <span className={styles.entryTitle}>Burger del mese: {burger.name}</span>
+          <span className={styles.entryTitle}>Limited Edition: {burger.name}</span>
           <span className={styles.entryDate}>
             {formatDayMonth(from)} - {formatDayMonth(to)}
           </span>

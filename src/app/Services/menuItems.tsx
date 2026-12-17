@@ -8,7 +8,7 @@ export interface Burger {
   allergens: string[];
   categories: string[];
   priceOptions: WeightOption[]; // replaces single price
-  burgerOfTheMonth: boolean;
+  seasonBurger: boolean; // the current season burger (one per season), shown in the homepage marquee
   olympian?: boolean;
   onMenu?: boolean; // if explicitly false, the burger is hidden from the menu page (but still available elsewhere, e.g. the calendar)
   extras?: ExtraOption[];
@@ -58,7 +58,7 @@ export const burgers: Burger[] = [
     allergens: ["glutine"], // list allergens for allergy info
     categories: ["vegetariano"], // e.g., vegan, vegetarian, fish, beef, spicy...
     priceOptions: [{ weight: 160, price: 15.90 }],
-    burgerOfTheMonth: false,
+    seasonBurger: false,
     olympian: false,
     extras: [
       { name: "Bacon nelle patate", price: 1.50 },
@@ -88,7 +88,7 @@ export const burgers: Burger[] = [
     allergens: ["glutine", "latticini"], // list allergens for allergy info
     categories: ["manzo"], // e.g., vegan, vegetarian, fish, beef, spicy...
     priceOptions: [{ weight: 200, price: 16.90 }],
-    burgerOfTheMonth: false,
+    seasonBurger: false,
     olympian: true,
     extras: [
       { name: "Bacon nelle patate", price: 1.50 },
@@ -119,7 +119,7 @@ export const burgers: Burger[] = [
     allergens: ["glutine"], // list allergens for allergy info
     categories: ["pollo"], // e.g., vegan, vegetarian, fish, beef, spicy...
     priceOptions: [{ weight: 140, price: 16.90 }],
-    burgerOfTheMonth: false,
+    seasonBurger: false,
     olympian: true,
     extras: [
       { name: "Bacon nelle patate", price: 1.50 },
@@ -149,7 +149,7 @@ export const burgers: Burger[] = [
     allergens: ["glutine", "latticini"], // list allergens for allergy info
     categories: ["maiale"], // e.g., vegan, vegetarian, fish, beef, spicy...
     priceOptions: [{ weight: 180, price: 16.90 }],
-    burgerOfTheMonth: false,
+    seasonBurger: false,
     olympian: true,
     extras: [
       { name: "Bacon nelle patate", price: 1.50 },
@@ -177,7 +177,7 @@ export const burgers: Burger[] = [
     allergens: ["glutine", "pesce"], // list allergens for allergy info
     categories: ["pesce"], // e.g., vegan, vegetarian, fish, beef, spicy...
     priceOptions: [{ weight: 120, price: 16.90 }],
-    burgerOfTheMonth: false,
+    seasonBurger: false,
     olympian: true,
     extras: [
       { name: "Bacon nelle patate", price: 1.50 },
@@ -207,7 +207,7 @@ export const burgers: Burger[] = [
     allergens: ["glutine", "latticini"], // list allergens for allergy info
     categories: ["manzo"], // e.g., vegan, vegetarian, fish, beef, spicy...
     priceOptions: [{ weight: 100, price: 12.40 },{ weight: 200, price: 13.90 }],
-    burgerOfTheMonth: false,
+    seasonBurger: false,
     extras: [
       { name: "Bacon nelle patate", price: 1.50 },
       { name: "Cheddar nelle patate", price: 1.50 },
@@ -236,7 +236,7 @@ export const burgers: Burger[] = [
     allergens: ["glutine"], // list allergens for allergy info
     categories: ["pollo"], // e.g., vegan, vegetarian, fish, beef, spicy...
     priceOptions: [{ weight: 100, price: 11.90 },{ weight: 200, price: 13.90 }],
-    burgerOfTheMonth: false,
+    seasonBurger: false,
     extras: [
       { name: "Bacon nelle patate", price: 1.50 },
       { name: "Cheddar nelle patate", price: 1.50 },
@@ -265,7 +265,7 @@ export const burgers: Burger[] = [
     allergens: ["glutine"], 
     categories: ["manzo"], 
     priceOptions: [{ weight: 100, price: 16.50 }],
-    burgerOfTheMonth: true,
+    seasonBurger: true,
     extras: [
       { name: "Bacon nelle patate", price: 1.50 },
       { name: "Cheddar nelle patate", price: 1.50 },
@@ -296,7 +296,7 @@ export const burgers: Burger[] = [
       { weight: 100, price: 12.90 },
       { weight: 160, price: 13.90 }
     ],
-    burgerOfTheMonth: false,
+    seasonBurger: false,
     extras: [{ name: "Cipolle caramellate", price: 1.5 },
     { name: "Bacon nelle patate", price: 1.50 },
     { name: "Cheddar nelle patate", price: 1.50 },
@@ -329,7 +329,7 @@ export const burgers: Burger[] = [
       { weight: 200, price: 18.50 },
       { weight: 300, price: 21.90 }
     ],
-    burgerOfTheMonth: false,
+    seasonBurger: false,
     extras: [
       { name: "Bacon nelle patate", price: 1.50 },
       { name: "Cheddar nelle patate", price: 1.50 },
@@ -355,7 +355,7 @@ export const burgers: Burger[] = [
     allergens: ["glutine", "latticini"], // list allergens for allergy info
     categories: ["manzo"], // e.g., vegan, vegetarian, fish, beef, spicy...
     priceOptions: [{ weight: 220, price: 15.90 }],
-    burgerOfTheMonth: false,
+    seasonBurger: false,
     extras: [
       { name: "Cipolle caramellate", price: 1.5 },
       { name: "Uovo al tegamino", price: 1.5 },
@@ -387,7 +387,7 @@ export const burgers: Burger[] = [
     priceOptions: [{ weight: 100, price: 13.90 },
       { weight: 160, price: 14.90 }
     ],
-    burgerOfTheMonth: false,
+    seasonBurger: false,
     extras: [
       { name: "Bacon nelle patate", price: 1.50 },
       { name: "Cheddar nelle patate", price: 1.50 },
@@ -419,7 +419,7 @@ export const burgers: Burger[] = [
       { weight: 160, price: 13.90 },
       { weight: 220, price: 14.90 }
     ],
-    burgerOfTheMonth: false,
+    seasonBurger: false,
     extras: [
       { name: "Cipolle caramellate", price: 1.50 },
       { name: "Uovo al tegamino", price: 1.50 },
@@ -453,7 +453,7 @@ export const burgers: Burger[] = [
       { weight: 100, price: 18.90 },
       { weight: 160, price: 19.90 }
     ],
-    burgerOfTheMonth: false,
+    seasonBurger: false,
     extras: [
       { name: "Bacon nelle patate", price: 1.50 },
       { name: "Cheddar nelle patate", price: 1.50 },
@@ -485,7 +485,7 @@ export const burgers: Burger[] = [
       { weight: 100, price: 13.50 },
       { weight: 160, price: 14.50 }
     ],
-    burgerOfTheMonth: false,
+    seasonBurger: false,
     extras: [
       { name: "Bacon nelle patate", price: 1.50 },
       { name: "Cheddar nelle patate", price: 1.50 },
@@ -514,7 +514,7 @@ export const burgers: Burger[] = [
     priceOptions: [
       { weight: 100, price: 14.90 }
     ],
-    burgerOfTheMonth: false,
+    seasonBurger: false,
     extras: [
       { name: "Bacon nelle patate", price: 1.50 },
       { name: "Cheddar nelle patate", price: 1.50 },
@@ -541,7 +541,7 @@ export const burgers: Burger[] = [
     allergens: ["glutine"], // list allergens for allergy info
     categories: ["manzo", "piccante"], // e.g., vegan, vegetarian, fish, beef, spicy...
     priceOptions: [{ weight: 200, price: 16.50 }],
-    burgerOfTheMonth: false,
+    seasonBurger: false,
     extras: [
       { name: "Bacon nelle patate", price: 1.50 },
       { name: "Cheddar nelle patate", price: 1.50 },
@@ -571,7 +571,7 @@ export const burgers: Burger[] = [
     allergens: ["glutine"], // list allergens for allergy info
     categories: ["maiale"], // e.g., vegan, vegetarian, fish, beef, spicy...
     priceOptions: [{ weight: 100, price: 14.90 }],
-    burgerOfTheMonth: false,
+    seasonBurger: false,
     extras: [
       { name: "Bacon nelle patate", price: 1.50 },
       { name: "Cheddar nelle patate", price: 1.50 },
@@ -596,7 +596,7 @@ export const burgers: Burger[] = [
     allergens: ["glutine"], // list allergens for allergy info
     categories: ["maiale"], // e.g., vegan, vegetarian, fish, beef, spicy...
     priceOptions: [{ weight: 100, price: 15.90 }],
-    burgerOfTheMonth: false,
+    seasonBurger: false,
     extras: [
       { name: "Bacon nelle patate", price: 1.50 },
       { name: "Cheddar nelle patate", price: 1.50 },
@@ -622,7 +622,7 @@ export const burgers: Burger[] = [
     allergens: ["glutine"], // list allergens for allergy info
     categories: ["vegano"], // e.g., vegan, vegetarian, fish, beef, spicy...
     priceOptions: [{ weight: 100, price: 12.90 }],
-    burgerOfTheMonth: false,
+    seasonBurger: false,
     extras: [
       { name: "Bacon nelle patate", price: 1.50 },
       { name: "Cheddar nelle patate", price: 1.50 },
@@ -652,7 +652,7 @@ export const burgers: Burger[] = [
     priceOptions: [
       { weight: 100, price: 14.50 }
     ],
-    burgerOfTheMonth: false,
+    seasonBurger: false,
     extras: [
       { name: "Bacon nelle patate", price: 1.50 },
       { name: "Cheddar nelle patate", price: 1.50 },
@@ -682,7 +682,7 @@ export const burgers: Burger[] = [
     priceOptions: [
       { weight: 100, price: 24.90 }
     ],
-    burgerOfTheMonth: true,
+    seasonBurger: true,
     extras: [
       { name: "Bacon nelle patate", price: 1.50 },
       { name: "Cheddar nelle patate", price: 1.50 },
@@ -710,7 +710,7 @@ export const burgers: Burger[] = [
     priceOptions: [
       { weight: 160, price: 16.50 }
     ],
-    burgerOfTheMonth: false,
+    seasonBurger: true, // shown in the homepage marquee
     extras: [
       { name: "Bacon nelle patate", price: 1.50 },
       { name: "Cheddar nelle patate", price: 1.50 },
@@ -741,7 +741,7 @@ export const burgers: Burger[] = [
     priceOptions: [
       { weight: 200, price: 16.50 }
     ],
-    burgerOfTheMonth: false,
+    seasonBurger: false,
     extras: [
       { name: "Bacon nelle patate", price: 1.50 },
       { name: "Cheddar nelle patate", price: 1.50 },
@@ -769,7 +769,7 @@ export const burgers: Burger[] = [
     priceOptions: [
       { weight: 100, price: 16.50 }
     ],
-    burgerOfTheMonth: true,
+    seasonBurger: true,
     extras: [
       { name: "Bacon nelle patate", price: 1.50 },
       { name: "Cheddar nelle patate", price: 1.50 },
@@ -798,7 +798,7 @@ export const burgers: Burger[] = [
     priceOptions: [
       { weight: 100, price: 14.50 }
     ],
-    burgerOfTheMonth: false,
+    seasonBurger: false,
     extras: [
       { name: "Bacon nelle patate", price: 1.50 },
       { name: "Cheddar nelle patate", price: 1.50 },
@@ -829,7 +829,7 @@ export const burgers: Burger[] = [
     priceOptions: [
       { weight: 100, price: 14.90 }
     ],
-    burgerOfTheMonth: false,
+    seasonBurger: false,
     extras: [
       { name: "Bacon nelle patate", price: 1.50 },
       { name: "Cheddar nelle patate", price: 1.50 },
@@ -859,7 +859,7 @@ export const burgers: Burger[] = [
     allergens: ["glutine"], // list allergens for allergy info
     categories: ["vegano"], // e.g., vegan, vegetarian, fish, beef, spicy...
     priceOptions: [{ weight: 100, price: 10.50 }],
-    burgerOfTheMonth: false,
+    seasonBurger: false,
     extras: [
       { name: "Formaggio", price: 1.5 },
       { name: "Uovo al tegamino", price: 1.5 },
@@ -890,7 +890,7 @@ export const burgers: Burger[] = [
     allergens: ["glutine"], // list allergens for allergy info
     categories: ["vegano", "piccante"], // e.g., vegan, vegetarian, fish, beef, spicy...
     priceOptions: [{ weight: 100, price: 9.90 }],
-    burgerOfTheMonth: false,
+    seasonBurger: false,
     extras: [
       { name: "Salsa al formaggio cheddar", price: 1.5 },
       { name: "Uovo al tegamino", price: 1.5 },
@@ -920,7 +920,7 @@ export const burgers: Burger[] = [
     allergens: ["glutine"], // list allergens for allergy info
     categories: ["vegano"], // e.g., vegan, vegetarian, fish, beef, spicy...
     priceOptions: [{ weight: 150, price: 13.50 }],
-    burgerOfTheMonth: false,
+    seasonBurger: false,
     extras: [
       { name: "Bacon nelle patate", price: 1.50 },
       { name: "Cheddar nelle patate", price: 1.50 },
@@ -947,7 +947,7 @@ export const burgers: Burger[] = [
     allergens: ["glutine"], // list allergens for allergy info
     categories: ["vegano"], // e.g., vegan, vegetarian, fish, beef, spicy...
     priceOptions: [{ weight: 115, price: 12.90 }],
-    burgerOfTheMonth: false,
+    seasonBurger: false,
     extras: [
       { name: "Bacon nelle patate", price: 1.50 },
       { name: "Cheddar nelle patate", price: 1.50 },
@@ -975,7 +975,7 @@ export const burgers: Burger[] = [
     allergens: ["glutine", "latticini", "pesce"], // list allergens for allergy info
     categories: ["pesce"], // e.g., vegan, vegetarian, fish, beef, spicy...
     priceOptions: [{ weight: 100, price: 14.90 }],
-    burgerOfTheMonth: false,
+    seasonBurger: false,
     extras: [
       { name: "Bacon nelle patate", price: 1.50 },
       { name: "Cheddar nelle patate", price: 1.50 },
@@ -1004,7 +1004,7 @@ export const burgers: Burger[] = [
     allergens: ["glutine"], // list allergens for allergy info
     categories: ["pesce"], // e.g., vegan, vegetarian, fish, beef, spicy...
     priceOptions: [{ weight: 115, price: 19.90 }],
-    burgerOfTheMonth: false,
+    seasonBurger: false,
     extras: [
       { name: "Bacon nelle patate", price: 1.50 },
       { name: "Cheddar nelle patate", price: 1.50 },
@@ -1032,7 +1032,7 @@ export const burgers: Burger[] = [
     allergens: ["glutine", "latticini"], // list allergens for allergy info
     categories: ["pesce"], // e.g., vegan, vegetarian, fish, beef, spicy...
     priceOptions: [{ weight: 100, price: 14.90 }],
-    burgerOfTheMonth: false,
+    seasonBurger: false,
     extras: [
       { name: "Bacon nelle patate", price: 1.50 },
       { name: "Cheddar nelle patate", price: 1.50 },
@@ -1062,7 +1062,7 @@ export const burgers: Burger[] = [
     allergens: ["glutine"], // list allergens for allergy info
     categories: ["pesce","burgHero"], // e.g., vegan, vegetarian, fish, beef, spicy...
     priceOptions: [{ weight: 120, price: 14.90 }],
-    burgerOfTheMonth: false,
+    seasonBurger: false,
     extras: [
       { name: "Bacon nelle patate", price: 1.50 },
       { name: "Cheddar nelle patate", price: 1.50 },
@@ -1094,7 +1094,7 @@ export const burgers: Burger[] = [
     allergens: ["glutine"], // list allergens for allergy info
     categories: ["manzo"], // e.g., vegan, vegetarian, fish, beef, spicy...
     priceOptions: [{ weight: 200, price: 16.50 }],
-    burgerOfTheMonth: true,
+    seasonBurger: true,
     extras: [
       { name: "Bacon nelle patate", price: 1.50 },
       { name: "Cheddar nelle patate", price: 1.50 },
@@ -1122,7 +1122,7 @@ export const burgers: Burger[] = [
     allergens: ["glutine"], // list allergens for allergy info
     categories: ["pesce","burgHero"], // e.g., vegan, vegetarian, fish, beef, spicy...
     priceOptions: [{ weight: 120, price: 14.90 }],
-    burgerOfTheMonth: false,
+    seasonBurger: false,
     extras: [
       { name: "Bacon nelle patate", price: 1.50 },
       { name: "Cheddar nelle patate", price: 1.50 },
@@ -1153,7 +1153,7 @@ export const burgers: Burger[] = [
     allergens: ["glutine", "uovo", "latte"], // list allergens for allergy info
     categories: ["pollo","burgHero"], // e.g., vegan, vegetarian, fish, beef, spicy...
     priceOptions: [{ weight: 120, price: 14.90 }],
-    burgerOfTheMonth: false,
+    seasonBurger: false,
     extras: [
       { name: "Bacon nelle patate", price: 1.50 },
       { name: "Cheddar nelle patate", price: 1.50 },
@@ -1186,7 +1186,7 @@ export const burgers: Burger[] = [
     allergens: ["glutine"], // list allergens for allergy info
     categories: ["manzo"], // e.g., vegan, vegetarian, fish, beef, spicy...
     priceOptions: [{ weight: 100, price: 13.00 }, { weight: 200, price: 14.50 }],
-    burgerOfTheMonth: false,
+    seasonBurger: false,
     extras: [
       { name: "Bacon nelle patate", price: 1.50 },
       { name: "Cheddar nelle patate", price: 1.50 },
@@ -1219,7 +1219,7 @@ export const burgers: Burger[] = [
       { weight: 100, price: 13.50 },
       { weight: 160, price: 14.50 }
     ],
-    burgerOfTheMonth: false,
+    seasonBurger: false,
     extras: [
       { name: "Bacon nelle patate", price: 1.50 },
       { name: "Cheddar nelle patate", price: 1.50 },
@@ -1249,7 +1249,7 @@ export const burgers: Burger[] = [
     categories: ["manzo"], // e.g., vegan, vegetarian, fish, beef, spicy...
     priceOptions: [{ weight: 100, price: 16.50 },
     ],
-    burgerOfTheMonth: true,
+    seasonBurger: true,
     onMenu:true,
     extras: [
       { name: "Bacon nelle patate", price: 1.50 },
@@ -1279,7 +1279,7 @@ export const burgers: Burger[] = [
     categories: ["maiale"], // e.g., vegan, vegetarian, fish, beef, spicy...
     priceOptions: [{ weight: 100, price: 16.50 },
     ],
-    burgerOfTheMonth: false,
+    seasonBurger: false,
     onMenu:false,
     extras: [
       { name: "Bacon nelle patate", price: 1.50 },
@@ -1308,7 +1308,7 @@ export const burgers: Burger[] = [
     categories: ["manzo"], // e.g., vegan, vegetarian, fish, beef, spicy...
     priceOptions: [{ weight: 100, price: 16.50 },
     ],
-    burgerOfTheMonth: false,
+    seasonBurger: false,
     onMenu:true,
     extras: [
       { name: "Bacon nelle patate", price: 1.50 },
@@ -1338,7 +1338,7 @@ export const burgers: Burger[] = [
     categories: ["maiale"], // e.g., vegan, vegetarian, fish, beef, spicy...
     priceOptions: [{ weight: 100, price: 15.90 },
     ],
-    burgerOfTheMonth: false,
+    seasonBurger: false,
     onMenu: false, // limited edition: shown in the calendar, not yet in the menu
     extras: [
       { name: "Bacon nelle patate", price: 1.50 },

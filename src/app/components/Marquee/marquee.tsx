@@ -17,7 +17,7 @@ export default function BurgerMarquee() {
     const [newsModalOpen, setNewsModalOpen] = useState(false);
     const [selectedNewsModalContent, setSelectedNewsModalContent] = useState<NewsModalContent | null>(null);
 
-    const burgerOfTheMonth = burgers.find(burger => burger.burgerOfTheMonth === true)
+    const seasonBurger = burgers.find(burger => burger.seasonBurger === true)
     /* const newsOfTheMonth = newsItems.reduce((max: NewsItems, news: NewsItems) => news.id > max.id ? news : max, newsItems[0]); */
     const newsOfTheMonth = newsItems; // Show all news items
 
@@ -46,13 +46,13 @@ export default function BurgerMarquee() {
     return (
         <>
             <Marquee speed={100} gradient={false} pauseOnHover className={styles.marqueeContainer} autoFill={true}>
-                {/* Burger of the Month */}
-                {burgerOfTheMonth && (
-                    <div onClick={() => openModal(burgerOfTheMonth)} className={styles.itemWrapper}>
+                {/* Season Burger */}
+                {seasonBurger && (
+                    <div onClick={() => openModal(seasonBurger)} className={styles.itemWrapper}>
                         <div className={styles.imageWrapper}>
                             <Image
-                                src={burgerOfTheMonth.imageSmallUrl ?? "/images/default-burger.jpg"}
-                                alt={burgerOfTheMonth.name}
+                                src={seasonBurger.imageSmallUrl ?? "/images/default-burger.jpg"}
+                                alt={seasonBurger.name}
                                 width={60}
                                 height={60}
                                 style={{ objectFit: 'contain', marginRight: '0.0rem' }}
@@ -60,8 +60,8 @@ export default function BurgerMarquee() {
                             />
                         </div>
                         <div className={styles.textWrapper}>
-                            <div className={styles.burgerLabel}>LIMITED EDITION!</div>
-                            <div className={styles.burgerName}>{burgerOfTheMonth.name}</div>
+                            <div className={styles.burgerLabel}>BURGER DI STAGIONE!</div>
+                            <div className={styles.burgerName}>{seasonBurger.name}</div>
                         </div>
                     </div>
                 )}
