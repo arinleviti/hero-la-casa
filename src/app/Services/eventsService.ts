@@ -137,7 +137,15 @@ export const restaurantEvents: RestaurantEvent[] = [
     icon: '/events-icons/santa-grinch-icon.webp',
     title: '🎅Babbo Natale e il Grinch!🤢',
     from: '2026-12-23',
-    to: '2026-12-23'
+    to: '2026-12-23',
+    link: 'https://heroburger.plateform.app/frontpage/esperienze/fe1b3e61e651c77b457e9e99a3a09529/reserve',
+    imageLink: '/events/babbo-natale-grinch.webp',
+    description: `Il 23 dicembre vi aspetta una serata davvero speciale!
+
+Il Natale si trasforma in un'esperienza magica per grandi e piccini!
+Vi aspettiamo per una serata speciale: BABBO NATALE 🎅 farà visita qui da HERO, arriverà carico di regali, pronto a sorprendere i bambini con la sua presenza affettuosa e a scattare foto indimenticabili insieme a loro.
+
+MA ATTENZIONE... con lui arriverà anche il GRINCH 💚 che, con il suo carattere buffo e simpatico, sarà al nostro fianco per assicurarsi che il divertimento non manchi mai.`,
   },
   {
     id: 12,
@@ -267,5 +275,11 @@ export const burgerOfTheMonthEvents: BurgerOfTheMonthEvent[] = [
     burgerId: 46, // burger featured next month
     from: '2026-11-16',
     to: '2026-12-06',
+  },
+  {
+    id: 3,
+    burgerId: 48, // NONNA CLAUS (limited edition)
+    from: '2026-12-23',
+    to: '2027-01-10',
   },
 ];

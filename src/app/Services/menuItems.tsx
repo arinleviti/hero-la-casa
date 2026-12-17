@@ -1320,6 +1320,34 @@ export const burgers: Burger[] = [
     imageSmallUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/c_fill,g_auto,w_250,q_auto,f_auto/v1789560657/buenosaires_juym1z.webp",
     imageLargeUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/v1789560657/buenosaires_juym1z.webp"
   },
+  {
+    id: 48, // unique identifier
+    name: "NONNA CLAUS",
+    ingredients: [
+      "Ciabattina croccante",
+      "Lenticchie in umido",
+      "Coste al burro",
+      "Cotechino casereccio",
+      "Salsa cren (rafano) a parte"
+    ],
+    description:
+      "Nasce dalle cucine delle nostre nonne, unico nel suo genere: una ciabattina croccante racchiude lenticchie in umido, coste al burro e cotechino casereccio cotto lentamente a fuoco dolce, come da tradizione delle nostre nonne. Servito con salsa cren (rafano) a parte. Saprà conquistare il vostro palato.",
+    modalDescription: "Ciabattina croccante con lenticchie in umido, coste al burro e cotechino casereccio cotto lentamente a fuoco dolce come da tradizione delle nostre nonne. Servito con salsa cren (rafano) a parte.",
+    side: "Accompagnato da patatine non fritte",
+    allergens: ["glutine", "latticini"], // list allergens for allergy info
+    categories: ["maiale"], // e.g., vegan, vegetarian, fish, beef, spicy...
+    priceOptions: [{ weight: 100, price: 15.90 },
+    ],
+    burgerOfTheMonth: false,
+    onMenu: false, // limited edition: shown in the calendar, not yet in the menu
+    extras: [
+      { name: "Bacon nelle patate", price: 1.50 },
+      { name: "Cheddar nelle patate", price: 1.50 },
+      { name: "Cheddar + Bacon nelle patate", price: 2.50 }
+    ],
+    imageSmallUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/c_fill,g_auto,w_250,q_auto,f_auto/v1797522341/nonna-claus-burger_qgwktn.webp",
+    imageLargeUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/v1797522341/nonna-claus-burger_qgwktn.webp"
+  },
 ];
 
 
