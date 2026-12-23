@@ -66,7 +66,8 @@ export default function FilterBar({ filters, setFilters, scrollToTop }: FilterBa
           >
             POLLO
           </ToggleButton>
-          {<ToggleButton
+          {/* No venison burgers on the menu right now: uncomment when one comes back
+          <ToggleButton
             id="filter-mediumSpicy"
             value="mediumSpicy"
             type="checkbox"
@@ -75,7 +76,7 @@ export default function FilterBar({ filters, setFilters, scrollToTop }: FilterBa
             onClick={() => toggleFilter('deer')}
           >
             CERVO
-          </ToggleButton>}
+          </ToggleButton> */}
 
           <ToggleButton
             id="filter-deer"

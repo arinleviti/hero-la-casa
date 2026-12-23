@@ -19,6 +19,9 @@ import ScrollToFindUs from './components/scroll-to-find-us'; // client island
 import EventsCalendar from './components/EventsCalendar/events-calendar';
 /* import OlympicHero from './components/olympicHeroSection/olympic-hero'; */
 
+// Refresh the static page every hour, so date-based content (closures, summer
+// hours) changes on the right day without a new deploy.
+export const revalidate = 3600;
 
 export default function HomePage() {
 

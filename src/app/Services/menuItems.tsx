@@ -55,7 +55,8 @@ export const burgers: Burger[] = [
       "Un omaggio ai sapori della Puglia: la puccia pugliese racchiude melanzane grigliate, un medaglione di mozzarella panata e una salsa di pomodoro ricca e profumata. La cialda di grana croccante aggiunge un tocco di sapore intenso, mentre il basilico fresco completa l’esperienza con la sua fragranza inconfondibile. Un burger che celebra la tradizione culinaria pugliese con gusto e autenticità.",
       modalDescription:"Burger di melanzane grigliate con medaglione di mozzarella panata, salsa di pomodoro e cialda di grana nel pane pugliese.",
     side: "Accompagnato da patatine non fritte",
-    allergens: ["glutine"], // list allergens for allergy info
+    // autunno 2026: allergens: ["glutine"], // list allergens for allergy info
+    allergens: ["glutine", "latticini", "uova"],
     categories: ["vegetariano"], // e.g., vegan, vegetarian, fish, beef, spicy...
     priceOptions: [{ weight: 160, price: 15.90 }],
     seasonBurger: false,
@@ -64,10 +65,13 @@ export const burgers: Burger[] = [
       { name: "Bacon nelle patate", price: 1.50 },
       { name: "Cheddar nelle patate", price: 1.50 },
       { name: "Cheddar + Bacon nelle patate", price: 2.50 },
-      { name: "Mortadella", price: 2.00 },
+      // autunno 2026: { name: "Mortadella", price: 2.00 },
+      { name: "Mortadella", price: 1.50 },
     ],
-    imageSmallUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/c_fill,g_auto,w_250,q_auto,f_auto/v1783253510/Altamura_zix7uj.webp",
-    imageLargeUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/w_800,q_auto,f_auto/v1783253510/Altamura_zix7uj.webp",
+    // foto vecchia: imageSmallUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/c_fill,g_auto,w_250,q_auto,f_auto/v1783253510/Altamura_zix7uj.webp",
+    imageSmallUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/c_fill,g_auto,w_250,q_auto,f_auto/v1798018370/altamura-inverno-2026_cerr0s.webp",
+    // foto vecchia: imageLargeUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/w_800,q_auto,f_auto/v1783253510/Altamura_zix7uj.webp",
+    imageLargeUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/q_auto,f_auto/v1798018370/altamura-inverno-2026_cerr0s.webp",
     backgroundImage: "",
   },
   /*  {
@@ -196,7 +200,7 @@ export const burgers: Burger[] = [
       "Insalata gentile",
       "Pomodoro",
       "Irish Bacon",
-      "Insalata gentile",
+      // "Insalata gentile", // doppione
       "Cheddar cheese sauce",
       "Pane HERO",
     ],
@@ -206,7 +210,8 @@ export const burgers: Burger[] = [
     side: "Accompagnato da patatine non fritte",
     allergens: ["glutine", "latticini"], // list allergens for allergy info
     categories: ["manzo"], // e.g., vegan, vegetarian, fish, beef, spicy...
-    priceOptions: [{ weight: 100, price: 12.40 },{ weight: 200, price: 13.90 }],
+    // autunno 2026: priceOptions: [{ weight: 100, price: 12.40 },{ weight: 200, price: 13.90 }],
+    priceOptions: [{ weight: 100, price: 12.90 }, { weight: 160, price: 13.90 }, { weight: 200, price: 14.50 }],
     seasonBurger: false,
     extras: [
       { name: "Bacon nelle patate", price: 1.50 },
@@ -216,8 +221,10 @@ export const burgers: Burger[] = [
       { name: "Uovo al tegamino", price: 2.00 },
       { name: "Cetriolini", price: 1.00 }
     ],
-    imageSmallUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/c_fill,g_auto,w_250,q_auto,f_auto/v1751639883/angus-no-bg_z07lgp.png",
-    imageLargeUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/w_800,q_auto,f_auto/v1751639883/angus-no-bg_z07lgp.png",
+    // foto vecchia: imageSmallUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/c_fill,g_auto,w_250,q_auto,f_auto/v1751639883/angus-no-bg_z07lgp.png",
+    imageSmallUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/c_fill,g_auto,w_250,q_auto,f_auto/v1798018365/classico-inverno-2026_buayhl.webp",
+    // foto vecchia: imageLargeUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/w_800,q_auto,f_auto/v1751639883/angus-no-bg_z07lgp.png",
+    imageLargeUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/q_auto,f_auto/v1798018365/classico-inverno-2026_buayhl.webp",
 
   },
   {
@@ -233,9 +240,11 @@ export const burgers: Burger[] = [
       "Un burger di pollo dal gusto avvolgente: il filetto di pollo panato, croccante e saporito, si unisce alla freschezza dell’insalata gentile e del pomodoro maturo, racchiusi nel morbido pane HERO. Un classico intramontabile che conquista con semplicità e bontà.",
       modalDescription:"Burger di pollo panato con verdure fresche nel pane HERO.",
     side: "Accompagnato da patatine non fritte",
-    allergens: ["glutine"], // list allergens for allergy info
+    // prima: allergens: ["glutine"],
+    allergens: ["glutine", "uova"], // list allergens for allergy info
     categories: ["pollo"], // e.g., vegan, vegetarian, fish, beef, spicy...
-    priceOptions: [{ weight: 100, price: 11.90 },{ weight: 200, price: 13.90 }],
+    // autunno 2026: priceOptions: [{ weight: 100, price: 11.90 },{ weight: 200, price: 13.90 }],
+    priceOptions: [{ weight: 100, price: 11.90 }],
     seasonBurger: false,
     extras: [
       { name: "Bacon nelle patate", price: 1.50 },
@@ -244,8 +253,10 @@ export const burgers: Burger[] = [
       { name: "Bacon croccante", price: 1.50 },
       { name: "Uovo al tegamino", price: 2.00 }
     ],
-    imageSmallUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/c_fill,g_auto,w_250,q_auto,f_auto/v1775228468/chicken_t7mrfw.webp",
-    imageLargeUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/w_800,q_auto,f_auto/v1775228468/chicken_t7mrfw.webp"
+    // foto vecchia: imageSmallUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/c_fill,g_auto,w_250,q_auto,f_auto/v1775228468/chicken_t7mrfw.webp",
+    imageSmallUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/c_fill,g_auto,w_250,q_auto,f_auto/v1798018371/chicken-inverno-2026_tmva6m.webp",
+    // foto vecchia: imageLargeUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/w_800,q_auto,f_auto/v1775228468/chicken_t7mrfw.webp"
+    imageLargeUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/q_auto,f_auto/v1798018371/chicken-inverno-2026_tmva6m.webp",
   }
    /* {
     id: 8, 
@@ -274,7 +285,7 @@ export const burgers: Burger[] = [
     imageSmallUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/v1777046018/sapori_primavera_1_b9kgds.webp",
     imageLargeUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/w_800,q_auto,f_auto/v1777046018/sapori_primavera_1_b9kgds.webp",
   }, */
- /* ,
+  ,
   {
     id: 8, // unique identifier
     name: "NOSTRANO",
@@ -290,23 +301,27 @@ export const burgers: Burger[] = [
       "Un morso e sei tra le cime delle Dolomiti: succulenta carne di manzo avvolta dalla freschezza dell’insalata gentile e del pomodoro maturo. A dare carattere, un tocco affumicato di Speck delle Dolomiti, mentre una generosa colata di Fontal di Cavalese scivola lenta e cremosa, abbracciando ogni ingrediente. Il tutto è legato da un classico abbinamento di maionese e ketchup, racchiuso in un fragrante pane HERO. Un tributo ai sapori autentici, per chi ama sentirsi a casa ovunque.",
     modalDescription: "Burger di manzo con speck delle Dolomiti, Fontal di Cavalese e salsa speciale nel pane HERO.",
       side: "Accompagnato da patatine non fritte",
-    allergens: ["glutine", "latticini"], // list allergens for allergy info
+    // autunno 2026: allergens: ["glutine", "latticini"], // list allergens for allergy info
+    allergens: ["glutine", "latticini", "uova"],
     categories: ["manzo"], // e.g., vegan, vegetarian, fish, beef, spicy...
-    priceOptions: [
-      { weight: 100, price: 12.90 },
-      { weight: 160, price: 13.90 }
-    ],
+    // autunno 2026: priceOptions: [
+    //   { weight: 100, price: 12.90 },
+    //   { weight: 160, price: 13.90 }
+    //   ],
+    priceOptions: [{ weight: 100, price: 12.90 }, { weight: 160, price: 13.90 }, { weight: 200, price: 14.50 }],
     seasonBurger: false,
     extras: [{ name: "Cipolle caramellate", price: 1.5 },
     { name: "Bacon nelle patate", price: 1.50 },
     { name: "Cheddar nelle patate", price: 1.50 },
     { name: "Cheddar + Bacon nelle patate", price: 2.50 }
     ],
-    imageSmallUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/c_fill,g_auto,w_250,q_auto,f_auto/v1751639875/Nostrano_rree3j.png",
-    imageLargeUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/w_800,q_auto,f_auto/v1751639875/Nostrano_rree3j.png",
+    // foto vecchia: imageSmallUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/c_fill,g_auto,w_250,q_auto,f_auto/v1751639875/Nostrano_rree3j.png",
+    imageSmallUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/c_fill,g_auto,w_250,q_auto,f_auto/v1798018366/nostrano-inverno-2026_gbm0l8.webp",
+    // foto vecchia: imageLargeUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/w_800,q_auto,f_auto/v1751639875/Nostrano_rree3j.png",
+    imageLargeUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/q_auto,f_auto/v1798018366/nostrano-inverno-2026_gbm0l8.webp",
     backgroundImage: "https://res.cloudinary.com/dvr9t29vj/image/upload/v1752841650/Parco-Naturale-Paneveggio-Pale-di-San-Martino-2_1_gn2mdi.png",
     origin: "Km 0"
-  } */,
+  },
   {
     id: 9, // unique identifier
     name: "CRUDO",
@@ -323,7 +338,8 @@ export const burgers: Burger[] = [
       "Un burger che osa con classe: pregiata tartare di Fassona piemontese, lasciata cruda per esaltarne tutta la purezza e la delicatezza. Ad accompagnarla, insalata gentile, pomodori soleggiati e germogli freschi, in un equilibrio di freschezza e profondità. La cipolla caramellata aggiunge dolcezza, mentre la salsa tartare firma il piatto con un tocco deciso. Il tutto racchiuso nel morbido pane HERO. Crudo, sì—ma con stile.",
     modalDescription: "Burger con tartare di Fassona piemontese, cipolla caramellata e salsa tartare nel pane HERO.",
       side: "Accompagnato da patatine non fritte",
-    allergens: ["glutine", "latticini"], // list allergens for allergy info
+    // autunno 2026: allergens: ["glutine", "latticini"], // list allergens for allergy info
+    allergens: ["glutine", "latticini", "uova", "senape"],
     categories: ["manzo"], // e.g., vegan, vegetarian, fish, beef, spicy...
     priceOptions: [{ weight: 100, price: 14.90 },
       { weight: 200, price: 18.50 },
@@ -335,10 +351,12 @@ export const burgers: Burger[] = [
       { name: "Cheddar nelle patate", price: 1.50 },
       { name: "Cheddar + Bacon nelle patate", price: 2.50 }
     ],
-    imageSmallUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/c_fill,g_auto,w_250,q_auto,f_auto/v1751639880/Crudo-no-bg_q8yizx.png",
-    imageLargeUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/w_800,q_auto,f_auto/v1751639880/Crudo-no-bg_q8yizx.png"
-  }
- /*  {
+    // foto vecchia: imageSmallUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/c_fill,g_auto,w_250,q_auto,f_auto/v1751639880/Crudo-no-bg_q8yizx.png",
+    imageSmallUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/c_fill,g_auto,w_250,q_auto,f_auto/v1798018366/crudo-inverno-2026_bros9q.webp",
+    // foto vecchia: imageLargeUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/w_800,q_auto,f_auto/v1751639880/Crudo-no-bg_q8yizx.png"
+    imageLargeUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/q_auto,f_auto/v1798018366/crudo-inverno-2026_bros9q.webp",
+  },
+  {
     id: 10, // unique identifier
     name: "TIMBER BURGER",
     ingredients: [
@@ -352,21 +370,26 @@ export const burgers: Burger[] = [
     description: "Il burger ufficiale del Timber Team Giacomelli! Una carica di energia e gusto pensata per chi non teme il bosco né la fame. Robusta carne di manzo, accompagnata da peperoni grigliati e speck scottato alla perfezione, per un’esplosione affumicata e succosa. La rosella alla piastra aggiunge carattere e croccantezza, mentre la protagonista è lei: una salsa al pepe rosa fatta in casa, intensa e profumata come una passeggiata tra i larici. Il tutto avvolto nel fidato pane HERO. Un panino da veri boscaioli. Ma con stile.",
     modalDescription: "Burger di manzo con speck grigliato, peperoni e salsa al pepe rosa nel pane HERO.",
     side: "Accompagnato da patatine non fritte",
-    allergens: ["glutine", "latticini"], // list allergens for allergy info
+    // prima: allergens: ["glutine", "latticini"],
+    allergens: ["glutine", "latticini", "uova"], // list allergens for allergy info
     categories: ["manzo"], // e.g., vegan, vegetarian, fish, beef, spicy...
-    priceOptions: [{ weight: 220, price: 15.90 }],
+    // vecchio prezzo: priceOptions: [{ weight: 220, price: 15.90 }],
+    priceOptions: [{ weight: 100, price: 14.90 }, { weight: 160, price: 15.90 }, { weight: 200, price: 16.50 }],
     seasonBurger: false,
     extras: [
       { name: "Cipolle caramellate", price: 1.5 },
-      { name: "Uovo al tegamino", price: 1.5 },
+      // vecchio prezzo: { name: "Uovo al tegamino", price: 1.5 },
+      { name: "Uovo al tegamino", price: 2.00 },
       { name: "Bacon nelle patate", price: 1.50 },
       { name: "Cheddar nelle patate", price: 1.50 },
       { name: "Cheddar + Bacon nelle patate", price: 2.50 }
     ],
-    imageSmallUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/c_fill,g_auto,w_250,q_auto,f_auto/v1751639880/Timber-no-bg_woc0to.png", // optional for UI
-    imageLargeUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/w_800,q_auto,f_auto/v1751639880/Timber-no-bg_woc0to.png",
+    // foto vecchia: imageSmallUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/c_fill,g_auto,w_250,q_auto,f_auto/v1751639880/Timber-no-bg_woc0to.png", // optional for UI
+    imageSmallUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/c_fill,g_auto,w_250,q_auto,f_auto/v1798018369/timber-inverno-2026_yq5wm3.webp",
+    // foto vecchia: imageLargeUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/w_800,q_auto,f_auto/v1751639880/Timber-no-bg_woc0to.png",
+    imageLargeUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/q_auto,f_auto/v1798018369/timber-inverno-2026_yq5wm3.webp",
     backgroundImage: "https://res.cloudinary.com/dvr9t29vj/image/upload/v1752842107/timber-team_pnlr39.jpg"
-  }, */
+  },
  /*  {
     id: 11, // unique identifier
     name: "KEPPORKO",
@@ -431,7 +454,7 @@ export const burgers: Burger[] = [
     imageLargeUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/w_800,q_auto,f_auto/v1752839750/Hero-Il-Goloso_kci3mu.png"
 
 
-  } */,
+  } */
   {
     id: 12, // unique identifier
     name: "IL TARTUFO",
@@ -447,22 +470,27 @@ export const burgers: Burger[] = [
       "Un burger che celebra il lusso dei sapori autunnali: il pane nero come il carbone racchiude una vellutata crema di zucca, arricchita dalla morbidezza della robiola. L’insalata gentile aggiunge freschezza e croccantezza, mentre le scaglie di tartufo nero donano un aroma intenso e avvolgente, trasformando ogni morso in un’esperienza gourmet.",
     modalDescription: "Pane nero con crema di zucca, robiola e scaglie di tartufo nero.",
       side: "Accompagnato da patatine non fritte",
-    allergens: ["glutine", "latticini"], // list allergens for allergy info
+    // autunno 2026: allergens: ["glutine", "latticini"], // list allergens for allergy info
+    allergens: ["glutine", "latticini", "sesamo"],
     categories: ["manzo"], // e.g., vegan, vegetarian, fish, beef, spicy...
-    priceOptions: [
-      { weight: 100, price: 18.90 },
-      { weight: 160, price: 19.90 }
-    ],
+    // autunno 2026: priceOptions: [
+    //   { weight: 100, price: 18.90 },
+    //   { weight: 160, price: 19.90 }
+    //   ],
+    priceOptions: [{ weight: 100, price: 18.50 }, { weight: 160, price: 19.50 }, { weight: 200, price: 19.90 }],
     seasonBurger: false,
     extras: [
       { name: "Bacon nelle patate", price: 1.50 },
       { name: "Cheddar nelle patate", price: 1.50 },
       { name: "Cheddar + Bacon nelle patate", price: 2.50 }
     ],
-    imageSmallUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/c_fill,g_auto,w_250,q_auto,f_auto/v1789559356/tartufoAutunno2026_rtvyml.webp",
-    imageLargeUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/v1789559356/tartufoAutunno2026_rtvyml.webp"
+    // foto vecchia: imageSmallUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/c_fill,g_auto,w_250,q_auto,f_auto/v1789559356/tartufoAutunno2026_rtvyml.webp",
+    imageSmallUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/c_fill,g_auto,w_250,q_auto,f_auto/v1798018368/tartufo-inverno-2026_vlbxsd.webp",
+    // foto vecchia: imageLargeUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/v1789559356/tartufoAutunno2026_rtvyml.webp"
+    imageLargeUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/q_auto,f_auto/v1798018368/tartufo-inverno-2026_vlbxsd.webp",
 
   },
+  /* tolto dal menu inverno 2026/27
   {
     id: 13, // unique identifier
     name: "ITALIANO",
@@ -494,7 +522,7 @@ export const burgers: Burger[] = [
     imageSmallUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/c_fill,g_auto,w_250,q_auto,f_auto/v1752839752/Hero-ltaliano_s5msgu.png",
     imageLargeUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/v1752839752/Hero-ltaliano_s5msgu.png"
     
-  },
+  }, */
  /* {
     id: 14, // unique identifier
     name: "MARRAKESH",
@@ -540,7 +568,8 @@ export const burgers: Burger[] = [
     side: "Accompagnato da patatine non fritte",
     allergens: ["glutine"], // list allergens for allergy info
     categories: ["manzo", "piccante"], // e.g., vegan, vegetarian, fish, beef, spicy...
-    priceOptions: [{ weight: 200, price: 16.50 }],
+    // autunno 2026: priceOptions: [{ weight: 200, price: 16.50 }],
+    priceOptions: [{ weight: 100, price: 15.50 }, { weight: 200, price: 16.50 }],
     seasonBurger: false,
     extras: [
       { name: "Bacon nelle patate", price: 1.50 },
@@ -550,10 +579,13 @@ export const burgers: Burger[] = [
       { name: "Peperoncino piccante tritato", price: 1.90 },
       { name: "Peperoncino Scorpion Trinidad (SHU 1.463.700)", price: 1.50 }
     ],
-    imageSmallUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/c_fill,g_auto,w_250,q_auto,f_auto/v1751639896/Mangiafuoco-no-bg_ofnztw.png",
-    imageLargeUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/w_800,q_auto,f_auto/v1751639896/Mangiafuoco-no-bg_ofnztw.png"
+    // foto vecchia: imageSmallUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/c_fill,g_auto,w_250,q_auto,f_auto/v1751639896/Mangiafuoco-no-bg_ofnztw.png",
+    imageSmallUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/c_fill,g_auto,w_250,q_auto,f_auto/v1798018366/mangiafuoco-inverno-2026_ejk43b.webp",
+    // foto vecchia: imageLargeUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/w_800,q_auto,f_auto/v1751639896/Mangiafuoco-no-bg_ofnztw.png"
+    imageLargeUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/q_auto,f_auto/v1798018366/mangiafuoco-inverno-2026_ejk43b.webp",
   },
 
+  /* tolto dal menu inverno 2026/27
   {
     id: 16, // unique identifier
     name: "MARANELLO",
@@ -579,7 +611,7 @@ export const burgers: Burger[] = [
     ],
     imageSmallUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/c_fill,g_auto,w_250,q_auto,f_auto/v1775228467/maranello_yauuip.webp",
     imageLargeUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/w_800,q_auto,f_auto/v1775228467/maranello_yauuip.webp"
-  },
+  }, */
 
   {
     id: 17, // unique identifier
@@ -593,7 +625,8 @@ export const burgers: Burger[] = [
     description: "Un burger che porta i sapori di Napoli direttamente nel tuo piatto: la carne di maiale succulenta si unisce alla freschezza dei friarielli, mentre la mozzarella impanata aggiunge un tocco di golosità e croccantezza. Il tutto è racchiuso in una ciabattina croccante, pronta a portare i sapori di Spaccanapoli direttamente nel tuo piatto. Un burger per chi ama i gusti autentici e decisi, con un tocco di tradizione partenopea.",
     modalDescription: "Burger di maiale con friarielli, mozzarella impanata e ciabattina croccante.",
     side: "Accompagnato da patatine non fritte",
-    allergens: ["glutine"], // list allergens for allergy info
+    // autunno 2026: allergens: ["glutine"], // list allergens for allergy info
+    allergens: ["glutine", "latticini", "uova"],
     categories: ["maiale"], // e.g., vegan, vegetarian, fish, beef, spicy...
     priceOptions: [{ weight: 100, price: 15.90 }],
     seasonBurger: false,
@@ -602,8 +635,10 @@ export const burgers: Burger[] = [
       { name: "Cheddar nelle patate", price: 1.50 },
       { name: "Cheddar + Bacon nelle patate", price: 2.50 }
     ],
-    imageSmallUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/c_fill,g_auto,w_250,q_auto,f_auto/v1775228468/spaccanapoli_znv13z.webp",
-    imageLargeUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/w_800,q_auto,f_auto/v1775228468/spaccanapoli_znv13z.webp"
+    // foto vecchia: imageSmallUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/c_fill,g_auto,w_250,q_auto,f_auto/v1775228468/spaccanapoli_znv13z.webp",
+    imageSmallUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/c_fill,g_auto,w_250,q_auto,f_auto/v1798018368/spaccanapoli-inverno-2026_fdplpu.webp",
+    // foto vecchia: imageLargeUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/w_800,q_auto,f_auto/v1775228468/spaccanapoli_znv13z.webp"
+    imageLargeUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/q_auto,f_auto/v1798018368/spaccanapoli-inverno-2026_fdplpu.webp",
   },
 
    {
@@ -619,7 +654,8 @@ export const burgers: Burger[] = [
     description: "Un burger che celebra i colori e i sapori della natura: il burger di verdure e avena, ricco di gusto e consistenza, si unisce all’hummus di barbabietola, che dona una dolcezza terrosa e un colore vibrante. Il bacon di carota aggiunge una nota affumicata e croccante, mentre l’insalata di cavolo cappuccio regala freschezza e croccantezza. Il tutto è racchiuso in un pane giallo alla curcuma, pronto a portare i sapori della natura direttamente nel tuo piatto. Un burger per chi ama i gusti autentici e decisi, con un tocco di creatività e colore.",
     modalDescription: "Burger di verdure e avena con hummus di barbabietola, bacon di carota, insalata di cavolo cappuccio e pane giallo alla curcuma.",
     side: "Accompagnato da patatine non fritte",
-    allergens: ["glutine"], // list allergens for allergy info
+    // autunno 2026: allergens: ["glutine"], // list allergens for allergy info
+    allergens: ["glutine", "sesamo"],
     categories: ["vegano"], // e.g., vegan, vegetarian, fish, beef, spicy...
     priceOptions: [{ weight: 100, price: 12.90 }],
     seasonBurger: false,
@@ -647,8 +683,10 @@ export const burgers: Burger[] = [
       "Un burger che porta i sapori di Xi'an direttamente nel tuo piatto: il pane verde racchiude un succulento burger umami, arricchito dalla piccantezza del kimchi e dalla croccantezza del cracker di alga. Il crumble di cipolla aggiunge una nota dolce e croccante, mentre la salsa agrodolce completa l'esperienza con un equilibrio perfetto tra sapori intensi e contrastanti.",
     modalDescription: "Burger umami con kimchi, cracker di alga, crumble di cipolla e salsa agrodolce nel pane verde.",
       side: "Accompagnato da patatine non fritte",
-    allergens: ["glutine"], // list allergens for allergy info
-    categories: ["manzo"], // e.g., vegan, vegetarian, fish, beef, spicy...
+    // autunno 2026: allergens: ["glutine"], // list allergens for allergy info
+    allergens: ["glutine", "soia", "sesamo"],
+    // prima: categories: ["manzo"],
+    categories: ["vegano"], // e.g., vegan, vegetarian, fish, beef, spicy...
     priceOptions: [
       { weight: 100, price: 14.50 }
     ],
@@ -658,8 +696,10 @@ export const burgers: Burger[] = [
       { name: "Cheddar nelle patate", price: 1.50 },
       { name: "Cheddar + Bacon nelle patate", price: 2.50 }
     ],
-    imageSmallUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/c_fill,g_auto,w_250,q_auto,f_auto/v1775228468/XiAn_jwwwpr.webp",
-    imageLargeUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/v1775228468/XiAn_jwwwpr.webp"
+    // foto vecchia: imageSmallUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/c_fill,g_auto,w_250,q_auto,f_auto/v1775228468/XiAn_jwwwpr.webp",
+    imageSmallUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/c_fill,g_auto,w_250,q_auto,f_auto/v1798018369/xian-inverno-2026_ulvrkh.webp",
+    // foto vecchia: imageLargeUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/v1775228468/XiAn_jwwwpr.webp"
+    imageLargeUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/q_auto,f_auto/v1798018369/xian-inverno-2026_ulvrkh.webp",
     
   },
   /* {
@@ -692,6 +732,7 @@ export const burgers: Burger[] = [
     imageLargeUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/w_800,q_auto,f_auto/v1754481682/wild-burger_ixpjwo.webp",
   }, */
  
+  /* tolto dal menu inverno 2026/27
   {
     id: 27, // unique identifier
     name: "SEASON BURGER",
@@ -719,7 +760,33 @@ export const burgers: Burger[] = [
     imageSmallUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/c_fill,g_auto,w_250,q_auto,f_auto/v1761858613/SEASON_OTTOBRE_2025_ksgsif.webp",
     imageLargeUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/v1761858613/SEASON_OTTOBRE_2025_ksgsif.webp"
 
-  } ,
+  } , */
+  {
+    id: 27, // unique identifier
+    name: "SEASON BURGER", // inverno 2026/27
+    ingredients: [
+      "Pane giallo al mais",
+      "Carne di manzo",
+      "Stracchino",
+      "Pancetta arrotolata grigliata",
+      "Radicchio di Treviso"
+    ],
+    description:
+      "Un burger che celebra i sapori invernali con un tocco di originalità. Il pane giallo al mais racchiude succulenta carne di manzo, arricchita dal gusto amarognolo del radicchio di Treviso e dalla croccantezza della pancetta arrotolata grigliata. Il morbido stracchino avvolge il tutto, creando un equilibrio perfetto tra sapori intensi e consistenze avvolgenti.",
+    modalDescription: "Burger di manzo con radicchio di Treviso, pancetta arrotolata grigliata e stracchino nel pane giallo al mais.",
+    side: "Accompagnato da patatine non fritte",
+    allergens: ["glutine", "latticini"], // list allergens for allergy info
+    categories: ["manzo"], // e.g., vegan, vegetarian, fish, beef, spicy...
+    priceOptions: [{ weight: 100, price: 15.50 }, { weight: 200, price: 16.50 }],
+    seasonBurger: true, // shown in the homepage marquee
+    extras: [
+      { name: "Bacon nelle patate", price: 1.50 },
+      { name: "Cheddar nelle patate", price: 1.50 },
+      { name: "Cheddar + Bacon nelle patate", price: 2.50 }
+    ],
+    imageSmallUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/c_fill,g_auto,w_250,q_auto,f_auto/v1767545271/season_burger_winter_rjuisj.webp",
+    imageLargeUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/w_800,q_auto,f_auto/v1767545271/season_burger_winter_rjuisj.webp"
+  },
   
   /* {
     id: 26, // unique identifier
@@ -810,7 +877,8 @@ export const burgers: Burger[] = [
     burgHeroUrl:"https://res.cloudinary.com/dvr9t29vj/image/upload/v1754308597/mikonos-viaggiatore_ahukp5.webp",
     origin: "1260 Km"
   } */
-   {
+   /* tolto dal menu inverno 2026/27
+  {
     id: 32, // unique identifier
     name: "BANGKOK",
     ingredients: [
@@ -840,7 +908,7 @@ export const burgers: Burger[] = [
     backgroundImage: "",
     burgHeroUrl:"https://res.cloudinary.com/dvr9t29vj/image/upload/v1761860539/STORY_BANKOK_pjlsct.webp",
     origin: "1260 Km"
-  },
+  }, */
  /*  {
     id: 16, // unique identifier
     name: "L'ORTOLANO",
@@ -919,15 +987,18 @@ export const burgers: Burger[] = [
       side: "Accompagnato da patatine non fritte",
     allergens: ["glutine"], // list allergens for allergy info
     categories: ["vegano"], // e.g., vegan, vegetarian, fish, beef, spicy...
-    priceOptions: [{ weight: 150, price: 13.50 }],
+    // autunno 2026: priceOptions: [{ weight: 150, price: 13.50 }],
+    priceOptions: [{ weight: 150, price: 13.90 }],
     seasonBurger: false,
     extras: [
       { name: "Bacon nelle patate", price: 1.50 },
       { name: "Cheddar nelle patate", price: 1.50 },
       { name: "Cheddar + Bacon nelle patate", price: 2.50 }
     ],
-    imageSmallUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/c_fill,g_auto,w_250,q_auto,f_auto/v1751639893/Donna-Nera-no-bg_j8ktfd.png", // optional for UI
-    imageLargeUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/w_800,q_auto,f_auto/v1751639893/Donna-Nera-no-bg_j8ktfd.png"
+    // foto vecchia: imageSmallUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/c_fill,g_auto,w_250,q_auto,f_auto/v1751639893/Donna-Nera-no-bg_j8ktfd.png", // optional for UI
+    imageSmallUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/c_fill,g_auto,w_250,q_auto,f_auto/v1798018365/donna-nera-inverno-2026_iuft25.webp",
+    // foto vecchia: imageLargeUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/w_800,q_auto,f_auto/v1751639893/Donna-Nera-no-bg_j8ktfd.png"
+    imageLargeUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/q_auto,f_auto/v1798018365/donna-nera-inverno-2026_iuft25.webp",
   },
   /* {
     id: 19, // unique identifier
@@ -963,7 +1034,8 @@ export const burgers: Burger[] = [
     name: "QUEBEC",
     ingredients: [
       "Pane nero",
-      "Salmone affumicato marinato nello sciroppo d’acero",
+      // autunno 2026: "Salmone affumicato marinato nello sciroppo d’acero",
+      "Salmone sfilacciato con sciroppo d’acero",
       "Salvia fritta",
       "Panna acida con pepe al limone",
       "Coleslaw di cavolo cappuccio"
@@ -972,7 +1044,8 @@ export const burgers: Burger[] = [
       "Un tuffo nei sapori del mare e della natura, racchiuso in un pane nero avvolgente. Il salmone affumicato, marinato nello sciroppo d’acero, si scioglie al morso, accompagnato dalla croccantezza dell’insalata di cavolo cappuccio. La panna acida con pepe al limone regala una nota fresca e vivace, mentre la salvia fritta aggiunge un tocco aromatico che completa questo burger unico e raffinato.",
     modalDescription: "Burger con salmone affumicato marinato nello sciroppo d’acero, panna acida e insalata di cavolo nel pane nero.",
       side: "Accompagnato da patatine non fritte",
-    allergens: ["glutine", "latticini", "pesce"], // list allergens for allergy info
+    // autunno 2026: allergens: ["glutine", "latticini", "pesce"], // list allergens for allergy info
+    allergens: ["glutine", "latticini", "pesce", "uova", "senape", "sesamo"],
     categories: ["pesce"], // e.g., vegan, vegetarian, fish, beef, spicy...
     priceOptions: [{ weight: 100, price: 14.90 }],
     seasonBurger: false,
@@ -981,8 +1054,10 @@ export const burgers: Burger[] = [
       { name: "Cheddar nelle patate", price: 1.50 },
       { name: "Cheddar + Bacon nelle patate", price: 2.50 }
     ],
-    imageSmallUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/c_fill,g_auto,w_250,q_auto,f_auto/v1768160498/quebec_burger_baxwcj.webp",
-    imageLargeUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/w_800,q_auto,f_auto/v1768160498/quebec_burger_baxwcj.webp",
+    // foto vecchia: imageSmallUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/c_fill,g_auto,w_250,q_auto,f_auto/v1768160498/quebec_burger_baxwcj.webp",
+    imageSmallUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/c_fill,g_auto,w_250,q_auto,f_auto/v1798018368/quebec-inverno-2026_uxohx1.webp",
+    // foto vecchia: imageLargeUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/w_800,q_auto,f_auto/v1768160498/quebec_burger_baxwcj.webp",
+    imageLargeUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/q_auto,f_auto/v1798018368/quebec-inverno-2026_uxohx1.webp",
     backgroundImage: "",
     burgHeroUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/v1761860801/STORY_QUEBEC_fpr6ze.webp"
   },
@@ -1001,7 +1076,8 @@ export const burgers: Burger[] = [
       "Un burger che porta il mare nel piatto: la ciabattina croccante e morbida racchiude un tentacolo di polpo cotto a bassa temperatura, avvolto da olive taggiasche e pomodori soleggiati. I filetti di acciughe aggiungono un tocco di sapidità, mentre la crema di patate completa l’esperienza con una nota vellutata e avvolgente. Un equilibrio perfetto tra sapori intensi e freschi, per un viaggio culinario unico.",
     modalDescription: "Burger con tentacolo di polpo, olive taggiasche, pomodori soleggiati e crema di patate nella ciabattina croccante.",
       side: "Accompagnato da patatine non fritte",
-    allergens: ["glutine"], // list allergens for allergy info
+    // autunno 2026: allergens: ["glutine"], // list allergens for allergy info
+    allergens: ["glutine", "pesce", "molluschi"],
     categories: ["pesce"], // e.g., vegan, vegetarian, fish, beef, spicy...
     priceOptions: [{ weight: 115, price: 19.90 }],
     seasonBurger: false,
@@ -1010,9 +1086,12 @@ export const burgers: Burger[] = [
       { name: "Cheddar nelle patate", price: 1.50 },
       { name: "Cheddar + Bacon nelle patate", price: 2.50 }
     ],
-    imageSmallUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/c_fill,g_auto,w_250,q_auto,f_auto/v1789560134/krakenAutunno2026_swmpsx.webp",
-    imageLargeUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/w_800,q_auto,f_auto/v1752839749/IL-KRAKEN_1_r2hmcp.png",
-    backgroundImage: "https://res.cloudinary.com/dvr9t29vj/image/upload/v1789560134/krakenAutunno2026_swmpsx.webp"
+    // foto vecchia: imageSmallUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/c_fill,g_auto,w_250,q_auto,f_auto/v1789560134/krakenAutunno2026_swmpsx.webp",
+    imageSmallUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/c_fill,g_auto,w_250,q_auto,f_auto/v1798018366/kraken-inverno-2026_asmabt.webp",
+    // foto vecchia: imageLargeUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/w_800,q_auto,f_auto/v1752839749/IL-KRAKEN_1_r2hmcp.png",
+    imageLargeUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/q_auto,f_auto/v1798018366/kraken-inverno-2026_asmabt.webp",
+    // foto vecchia: backgroundImage: "https://res.cloudinary.com/dvr9t29vj/image/upload/v1789560134/krakenAutunno2026_swmpsx.webp"
+    backgroundImage: "https://res.cloudinary.com/dvr9t29vj/image/upload/v1798018366/kraken-inverno-2026_asmabt.webp"
   },
   /* {
     id: 38, // unique identifier
@@ -1183,9 +1262,11 @@ export const burgers: Burger[] = [
     
     modalDescription: "Pane bretzel con burger di Angus, lardo, senape dolce bavarese, insalata gentile e noci tritate.",
       side: "Accompagnato da patatine non fritte",
-    allergens: ["glutine"], // list allergens for allergy info
+    // autunno 2026: allergens: ["glutine"], // list allergens for allergy info
+    allergens: ["glutine", "frutta a guscio", "senape"],
     categories: ["manzo"], // e.g., vegan, vegetarian, fish, beef, spicy...
-    priceOptions: [{ weight: 100, price: 13.00 }, { weight: 200, price: 14.50 }],
+    // autunno 2026: priceOptions: [{ weight: 100, price: 13.00 }, { weight: 200, price: 14.50 }],
+    priceOptions: [{ weight: 100, price: 12.90 }, { weight: 160, price: 13.90 }, { weight: 200, price: 14.50 }],
     seasonBurger: false,
     extras: [
       { name: "Bacon nelle patate", price: 1.50 },
@@ -1197,6 +1278,7 @@ export const burgers: Burger[] = [
     imageSmallUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/c_fill,g_auto,w_250,q_auto,f_auto/v1761858613/RUSTICO_escuqt.webp",
     imageLargeUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/v1761858613/RUSTICO_escuqt.webp"
   },
+  /* tolto dal menu inverno 2026/27
   {
     id: 26, // unique identifier
     name: "SOLEGGIATO",
@@ -1229,7 +1311,7 @@ export const burgers: Burger[] = [
     ],
     imageSmallUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/c_fill,g_auto,w_250,q_auto,f_auto/v1761858613/SOLEGGIATO_OTTOBRE_2025_zmsuvo.webp",
     imageLargeUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/v1761858613/SOLEGGIATO_OTTOBRE_2025_zmsuvo.webp"
-  },
+  }, */
  /*  {
     id: 45, // unique identifier
     name: "HALLOWEEN",
@@ -1304,10 +1386,12 @@ export const burgers: Burger[] = [
     
     modalDescription: "Pane blu con carne di diaframma, chimichurri, verdure pastellate e coleslaw.",
       side: "Accompagnato da patatine non fritte",
-    allergens: ["glutine", "latticini"], // list allergens for allergy info
+    // autunno 2026: allergens: ["glutine", "latticini"], // list allergens for allergy info
+    allergens: ["glutine", "latticini", "uova", "senape", "sesamo"],
     categories: ["manzo"], // e.g., vegan, vegetarian, fish, beef, spicy...
-    priceOptions: [{ weight: 100, price: 16.50 },
-    ],
+    // autunno 2026: priceOptions: [{ weight: 100, price: 16.50 },
+    //   ],
+    priceOptions: [{ weight: 180, price: 18.90 }],
     seasonBurger: false,
     onMenu:true,
     extras: [
@@ -1317,8 +1401,10 @@ export const burgers: Burger[] = [
       { name: "Cipolle caramellate", price: 1.50 },
       { name: "Uovo al tegame", price: 2.00 }
     ],
-    imageSmallUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/c_fill,g_auto,w_250,q_auto,f_auto/v1789560657/buenosaires_juym1z.webp",
-    imageLargeUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/v1789560657/buenosaires_juym1z.webp"
+    // foto vecchia: imageSmallUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/c_fill,g_auto,w_250,q_auto,f_auto/v1789560657/buenosaires_juym1z.webp",
+    imageSmallUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/c_fill,g_auto,w_250,q_auto,f_auto/v1798018370/buenos-aires-inverno-2026_vyndo5.webp",
+    // foto vecchia: imageLargeUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/v1789560657/buenosaires_juym1z.webp"
+    imageLargeUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/q_auto,f_auto/v1798018370/buenos-aires-inverno-2026_vyndo5.webp",
   },
   {
     id: 48, // unique identifier
@@ -1339,7 +1425,7 @@ export const burgers: Burger[] = [
     priceOptions: [{ weight: 100, price: 15.90 },
     ],
     seasonBurger: false,
-    onMenu: false, // limited edition: shown in the calendar, not yet in the menu
+    onMenu: true, // limited edition until 10 January 2027: set back to false afterwards
     extras: [
       { name: "Bacon nelle patate", price: 1.50 },
       { name: "Cheddar nelle patate", price: 1.50 },
@@ -1347,6 +1433,92 @@ export const burgers: Burger[] = [
     ],
     imageSmallUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/c_fill,g_auto,w_250,q_auto,f_auto/v1797522341/nonna-claus-burger_qgwktn.webp",
     imageLargeUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/v1797522341/nonna-claus-burger_qgwktn.webp"
+  },
+  {
+    id: 49, // unique identifier
+    name: "GOLDEN CRUNCH",
+    ingredients: [
+      "Pane al cacao",
+      "Filetto di pollo panato",
+      "Avocado",
+      "Uovo",
+      "Senape affumicata al pepe di Cayenna",
+      "Crumble di cipolla"
+    ],
+    description:
+      "Dorato, croccante e sorprendente: il pane al cacao racchiude un filetto di pollo panato, la cremosità dell’avocado e un uovo che avvolge ogni morso. La senape affumicata al pepe di Cayenna aggiunge carattere, mentre il crumble di cipolla regala l’ultima nota croccante.",
+    modalDescription: "Pollo panato con avocado, uovo, senape affumicata al pepe di Cayenna e crumble di cipolla nel pane al cacao.",
+    side: "Accompagnato da patatine non fritte",
+    allergens: ["glutine", "uova", "senape"], // list allergens for allergy info
+    categories: ["pollo"], // e.g., vegan, vegetarian, fish, beef, spicy...
+    priceOptions: [{ weight: 100, price: 15.90 }],
+    seasonBurger: false,
+    onMenu: true,
+    extras: [
+      { name: "Bacon nelle patate", price: 1.50 },
+      { name: "Cheddar nelle patate", price: 1.50 },
+      { name: "Cheddar + Bacon nelle patate", price: 2.50 },
+      { name: "Bacon croccante", price: 1.50 }
+    ],
+    imageSmallUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/c_fill,g_auto,w_250,q_auto,f_auto/v1798018366/golden-crunch-inverno-2026_lllrk4.webp",
+    imageLargeUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/q_auto,f_auto/v1798018366/golden-crunch-inverno-2026_lllrk4.webp",
+  },
+  {
+    id: 50, // unique identifier
+    name: "CANCUN",
+    ingredients: [
+      "Pane Cristal",
+      "Cochinita (maiale sfilacciato e speziato alla messicana)",
+      "Salsa verde piccante al tomatillo",
+      "Tortillas croccanti",
+      "Crema di fagioli neri"
+    ],
+    description:
+      "Un viaggio in Messico: il pane Cristal è farcito con cochinita, maiale sfilacciato e speziato alla messicana, su una vellutata crema di fagioli neri. La salsa verde al tomatillo porta freschezza e piccantezza, mentre le tortillas aggiungono la giusta croccantezza.",
+    modalDescription: "Pane Cristal con cochinita di maiale, salsa verde piccante al tomatillo, tortillas croccanti e crema di fagioli neri.",
+    side: "Accompagnato da patatine non fritte",
+    allergens: ["glutine"], // list allergens for allergy info
+    categories: ["maiale", "piccante"], // e.g., vegan, vegetarian, fish, beef, spicy...
+    priceOptions: [{ weight: 100, price: 13.90 }],
+    seasonBurger: false,
+    onMenu: true,
+    extras: [
+      { name: "Bacon nelle patate", price: 1.50 },
+      { name: "Cheddar nelle patate", price: 1.50 },
+      { name: "Cheddar + Bacon nelle patate", price: 2.50 },
+      { name: "Jalapeno", price: 1.50 },
+      { name: "Cipolle caramellate", price: 1.50 }
+    ],
+    imageSmallUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/c_fill,g_auto,w_250,q_auto,f_auto/v1798018370/cancun-inverno-2026_u7zup4.webp",
+    imageLargeUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/q_auto,f_auto/v1798018370/cancun-inverno-2026_u7zup4.webp",
+  },
+  {
+    id: 51, // unique identifier
+    name: "MUMBAI",
+    ingredients: [
+      "Pane HERO",
+      "Petto di pollo grigliato",
+      "Bacon",
+      "Zucchine grigliate",
+      "Salsa al curry",
+      "Pistacchi"
+    ],
+    description:
+      "I profumi dell’India nel nostro pane HERO: petto di pollo grigliato, bacon croccante e zucchine grigliate incontrano una salsa al curry avvolgente e aromatica. I pistacchi completano il tutto con una nota tostata e raffinata.",
+    modalDescription: "Pollo grigliato con bacon, zucchine grigliate, salsa al curry e pistacchi nel pane HERO.",
+    side: "Accompagnato da patatine non fritte",
+    allergens: ["glutine", "frutta a guscio", "latticini", "uova", "senape"], // list allergens for allergy info
+    categories: ["pollo"], // e.g., vegan, vegetarian, fish, beef, spicy...
+    priceOptions: [{ weight: 100, price: 14.90 }],
+    seasonBurger: false,
+    onMenu: true,
+    extras: [
+      { name: "Bacon nelle patate", price: 1.50 },
+      { name: "Cheddar nelle patate", price: 1.50 },
+      { name: "Cheddar + Bacon nelle patate", price: 2.50 }
+    ],
+    imageSmallUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/c_fill,g_auto,w_250,q_auto,f_auto/v1798018366/mumbai-inverno-2026_wmzbzp.webp",
+    imageLargeUrl: "https://res.cloudinary.com/dvr9t29vj/image/upload/q_auto,f_auto/v1798018366/mumbai-inverno-2026_wmzbzp.webp",
   },
 ];
 

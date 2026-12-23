@@ -199,3 +199,10 @@ align-items: center;
   }
   
 }
+
+/* Desktop: the burger fills the wrapper (max 500px) whatever the size of the original photo */
+@media (min-width: 992px) {
+  .imageWrapper > div:first-child {
+    width: 100%;
+  }
+}

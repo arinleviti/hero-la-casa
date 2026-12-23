@@ -154,6 +154,7 @@ export type OpeningHoursData = {
   entries: OpeningHourEntry[];
   lunchMenuNote: boolean;
   closureMessage?: string;
+  upcomingClosureNote?: string; // shown above the hours in the week before a closure
 };
 
 type ClosurePeriod = {
@@ -161,6 +162,7 @@ type ClosurePeriod = {
   startDay: number;
   endMonth: number;
   endDay: number;
+  notice?: string; // optional: shown above the opening hours in the 7 days before the closure
 };
 const openingHoursDefault = [
   { day: 'Lunedì', hours: 'Chiuso' },
@@ -184,6 +186,7 @@ const openingHoursSummer = [
 // Add one entry per closure period. Year is ignored — only month/day matter.
 const closurePeriods: ClosurePeriod[] = [
   { startMonth: 8, startDay: 7, endMonth: 8, endDay: 20 }, // 7–20 settembre
+  { startMonth: 11, startDay: 24, endMonth: 11, endDay: 25, notice: '🎄 Il 24 e 25 dicembre saremo chiusi. Buone feste! 🎄' }, // vigilia e Natale
 ];
 
 const italianMonths = [
@@ -200,6 +203,14 @@ function isWithinClosure(period: ClosurePeriod, now: Date): boolean {
   const start = new Date(year, period.startMonth, period.startDay, 0, 0, 0);
   const end = new Date(year, period.endMonth, period.endDay, 23, 59, 59);
   return now >= start && now <= end;
+}
+
+// True in the 7 days before the closure starts.
+function isClosureUpcoming(period: ClosurePeriod, now: Date): boolean {
+  const year = now.getFullYear();
+  const start = new Date(year, period.startMonth, period.startDay, 0, 0, 0);
+  const noticeFrom = new Date(year, period.startMonth, period.startDay - 7, 0, 0, 0);
+  return now >= noticeFrom && now < start;
 }
 
 export function getOpeningHours(): OpeningHoursData {
@@ -221,6 +232,7 @@ export function getOpeningHours(): OpeningHoursData {
   return {
     entries: isSummer ? openingHoursSummer : openingHoursDefault,
     lunchMenuNote: isSummer,
+    upcomingClosureNote: closurePeriods.find((period) => period.notice && isClosureUpcoming(period, now))?.notice,
   };
 }
 export interface Review {

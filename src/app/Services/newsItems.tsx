@@ -13,6 +13,13 @@ export interface NewsModalContent {
     modalLink?: string;
 }
 export const newsItems: NewsItems[] = [
+    // Da commentare dopo Natale
+    {
+        id: 5,
+        pic: "/MarqueeImgs/hero-burger-sleeping.png",
+        header1: "Buon Natale da Hero! 🎄",
+        header2: "Chiusi il 24 e 25 dicembre",
+    },
 
      {
         id: 1,
