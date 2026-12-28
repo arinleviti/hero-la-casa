@@ -150,7 +150,7 @@ export default function PrivacyPage() {
               <td>CookieScript</td>
               <td>Ricorda la tua scelta sui cookie</td>
               <td>Tecnico</td>
-              <td>30 giorni</td>
+              <td>180 giorni</td>
             </tr>
             <tr>
               <td>_ga, _ga_468DWJLVY4</td>

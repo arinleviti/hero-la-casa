@@ -27,7 +27,7 @@ gap: 1rem;
   text-align: center; 
   text-decoration: none;        /* remove underline */
   color: inherit;               /* use parent text color */
-  font-family: 'Geist', sans-serif;
+  font-family: var(--font-geist-sans), sans-serif;
   font-weight: 400; 
   font-size: 0.7rem;            /* optional: adjust weight */
   transition: color 0.2s ease;  /* smooth hover transition */

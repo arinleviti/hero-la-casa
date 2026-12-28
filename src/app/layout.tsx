@@ -1,7 +1,7 @@
 
 
 import type { Metadata } from "next";
-import { Geist, Geist_Mono, Montserrat, Nunito, Oswald, Anton, Alfa_Slab_One, Kalam } from "next/font/google";
+import { geistSans, montserrat, oswald, anton, alfaSlab, kalam } from "./fonts";
 import "./globals.css";
 import Navbar from "./components/Navbar/Navbar";
 import Footer from "./components/Footer/footer";
@@ -9,50 +9,6 @@ import Overlay from "./components/LandingPage/overlay";
 import Script from "next/script";
 import ConsentAnalytics from "./components/Analytics/consent-analytics";
 //import Snow from "./components/snow/snow";
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
-
-const montserrat = Montserrat({
-  weight: ['100', '400', '700'], // choose weights you need
-  subsets: ['latin'],
-  variable: '--font-montserrat',
-});
-
-const nunito = Nunito({
-  weight: ['200', '400', '900'],
-  subsets: ['latin'],
-  variable: '--font-nunito',
-});
-
-const oswald = Oswald({
-  weight: ['300', '400', '700'], // choose the weights you need
-  subsets: ['latin'],
-  variable: '--font-oswald',
-});
-
-const anton = Anton({
-  weight: '400', // only available weight
-  subsets: ['latin'],
-  variable: '--font-anton',
-});
-const alfaSlab = Alfa_Slab_One({
-  weight: "400", // Only one weight available
-  subsets: ["latin"],
-  variable: "--font-alfa-slab",
-});
-
-const kalam = Kalam({
-  weight: ["300", "400", "700"], // all available weights
-  subsets: ["latin"],
-  variable: "--font-kalam",
-});
 
 export const metadata: Metadata = {
   title: "HERO - La Casa del Burger",
@@ -97,7 +53,7 @@ export default function RootLayout({
         />
 
       </head>
-      <body className={`${geistSans.variable} ${geistMono.variable} ${montserrat.variable} ${nunito.variable} ${oswald.variable} ${anton.variable} ${alfaSlab.variable} ${kalam.variable}`}>
+      <body className={`${geistSans.variable} ${montserrat.variable} ${oswald.variable} ${anton.variable} ${alfaSlab.variable} ${kalam.variable}`}>
         {/* <Snow />   {❄ Snow overlay } */}
         <Overlay /> 
 
